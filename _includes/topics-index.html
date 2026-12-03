@@ -1,0 +1,12 @@
+{% comment %} List of topics for the current page language. Source: _topics/*.md (en) and _topics/*.ja.md (ja). {% endcomment %}
+{% assign lang = page.lang | default: "en" %}
+{% assign topics = site.topics | where: "lang", lang | sort: "order" %}
+<div class="rm-topics">
+{% for t in topics %}
+<section class="rm-sec rm-topic">
+<h2><a href="{{ t.url }}">{{ t.title }}</a></h2>
+<p>{{ t.summary }}</p>
+<p class="rm-topic__projects">{% if lang == "ja" %}主なプロジェクト: {% else %}Projects: {% endif %}{{ t.projects | join: " · " }}</p>
+</section>
+{% endfor %}
+</div>

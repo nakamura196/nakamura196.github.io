@@ -12,6 +12,9 @@ main:
   - title: "Projects"
     url: /projects/
 
+  - title: "Topics"
+    url: /topics/
+
   - title: "Grants"
     url: /grants/
 
@@ -33,6 +36,9 @@ ja:
 
   - title: "プロジェクト"
     url: /ja/projects/
+
+  - title: "トピック"
+    url: /ja/topics/
 
   - title: "研究課題"
     url: /ja/grants/

@@ -236,6 +236,9 @@ collections:
   talks:
     output: true
     permalink: /:collection/:path/
+  topics:
+    output: true
+    permalink: /:collection/:path/
 
 
 # These settings control how pages and collections are included in the site
@@ -251,6 +254,13 @@ defaults:
       comments: true
       share: true
       related: true
+  # _topics (permalinks are set in each file: /topics/<slug>/ and /ja/topics/<slug>/)
+  - scope:
+      path: ""
+      type: topics
+    values:
+      layout: single
+      author_profile: true
   # _pages
   - scope:
       path: ""
