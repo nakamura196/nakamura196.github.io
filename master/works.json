@@ -38,7 +38,12 @@
     },
     "see_also": [
       {
-        "@id": "https://toyo-bunko.github.io/tei-tools/",
+        "@id": "https://tei-tools.toyobunko-lab.jp/",
+        "label": "url",
+        "is_downloadable": false
+      },
+      {
+        "@id": "https://github.com/toyo-bunko/tei-tools",
         "label": "url",
         "is_downloadable": false
       },
@@ -48,7 +53,8 @@
       }
     ],
     "x-thumbnail": "/images/works/53693694.jpg",
-    "x-thumbnail-source": "og:image"
+    "x-thumbnail-source": "og:image",
+    "x-ldas-id": "teiTools"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/52984791",
@@ -84,13 +90,14 @@
     "to_date": "9999",
     "see_also": [
       {
-        "@id": "https://uparl-suikoden.vercel.app/",
-        "is_downloadable": false,
-        "label": "url"
+        "@id": "https://suikoden.ldas.jp/",
+        "label": "url",
+        "is_downloadable": false
       }
     ],
     "x-thumbnail": "/images/works/52984791.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "suikoden"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/52982867",
@@ -123,7 +130,7 @@
       ]
     },
     "from_date": "2026-03",
-    "to_date": "9999",
+    "to_date": "2026-11",
     "identifiers": {
       "rm:research_project_id": [
         "50040755"
@@ -131,17 +138,20 @@
     },
     "see_also": [
       {
-        "@id": "https://25-h01244.vercel.app/tei-3d-viewer",
-        "label": "url",
-        "is_downloadable": false
-      },
-      {
         "@id": "https://api.researchmap.jp/nakamura.satoru/research_projects/50040755",
         "label": "rm:research_project_id"
       }
     ],
     "x-thumbnail": "/images/works/52982867.jpg",
-    "x-thumbnail-source": "screenshot"
+    "x-thumbnail-source": "screenshot",
+    "x-ldas-id": "tei3d",
+    "x-former-url": [
+      "https://25-h01244.vercel.app/tei-3d-viewer"
+    ],
+    "x-successor": {
+      "name": "Awase",
+      "url": "https://awase.ldas.jp/"
+    }
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/52982866",
@@ -237,7 +247,8 @@
       }
     ],
     "x-thumbnail": "/images/works/46433830.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "dch"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/46433855",
@@ -273,13 +284,14 @@
     "to_date": "9999",
     "see_also": [
       {
-        "@id": "https://timeline-ashen.vercel.app/",
+        "@id": "https://ge-viewer.ldas.jp",
         "label": "url",
         "is_downloadable": false
       }
     ],
     "x-thumbnail": "/images/works/46433855.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "genetic-editions"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/46433835",
@@ -312,13 +324,14 @@
     "to_date": "9999",
     "see_also": [
       {
-        "@id": "https://sukilam-educational-metadata.vercel.app/",
+        "@id": "https://sukilam.ldas.jp/",
         "label": "url",
         "is_downloadable": false
       }
     ],
     "x-thumbnail": "/images/works/46433835.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "sukilam-lod"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/46433783",
@@ -351,10 +364,16 @@
         "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/ryukyu_miyakonojo/",
         "label": "url",
         "is_downloadable": false
+      },
+      {
+        "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/ryukyu_miyakonojo/en/",
+        "label": "url_en",
+        "is_downloadable": false
       }
     ],
     "x-thumbnail": "/images/works/46433783.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "miyakonojo-ryukyu"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/46433791",
@@ -387,10 +406,16 @@
         "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/glossary/",
         "label": "url",
         "is_downloadable": false
+      },
+      {
+        "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/glossary/en/",
+        "label": "url_en",
+        "is_downloadable": false
       }
     ],
     "x-thumbnail": "/images/works/46433791.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "glossary"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/46433780",
@@ -462,7 +487,8 @@
       }
     ],
     "x-thumbnail": "/images/works/46433775.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "goethe"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/46433769",
@@ -498,7 +524,8 @@
       }
     ],
     "x-thumbnail": "/images/works/46433769.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "j-soken"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/46433763",
@@ -576,6 +603,11 @@
         "is_downloadable": false
       },
       {
+        "@id": "https://khirin-t.rekihaku.ac.jp/engishiki/en/",
+        "label": "url_en",
+        "is_downloadable": false
+      },
+      {
         "@id": "https://api.researchmap.jp/nakamura.satoru/research_projects/32708239",
         "label": "rm:research_project_id"
       },
@@ -589,7 +621,8 @@
       }
     ],
     "x-thumbnail": "/images/works/36900480.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "engishiki"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/36900489",
@@ -625,8 +658,13 @@
     },
     "see_also": [
       {
-        "@id": "https://www.hi.u-tokyo.ac.jp/collection/degitalgallary/wakozukan/",
+        "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/wakozukan/",
         "label": "url",
+        "is_downloadable": false
+      },
+      {
+        "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/wakozukan/en/",
+        "label": "url_en",
         "is_downloadable": false
       },
       {
@@ -639,7 +677,8 @@
       }
     ],
     "x-thumbnail": "/images/works/36900489.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "wakozukan"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/36900486",
@@ -674,8 +713,13 @@
     },
     "see_also": [
       {
-        "@id": "https://www.hi.u-tokyo.ac.jp/collection/degitalgallary/ryukyu/",
+        "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/ryukyu/",
         "label": "url",
+        "is_downloadable": false
+      },
+      {
+        "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/ryukyu/en/",
+        "label": "url_en",
         "is_downloadable": false
       },
       {
@@ -684,7 +728,8 @@
       }
     ],
     "x-thumbnail": "/images/works/36900486.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "shoho-ryukyu"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/36900498",
@@ -719,8 +764,13 @@
     },
     "see_also": [
       {
-        "@id": "https://static.toyobunko-lab.jp/suikeichuzu/",
+        "@id": "https://toyobunko-lab.jp/app/suikeichuzu/",
         "label": "url",
+        "is_downloadable": false
+      },
+      {
+        "@id": "https://toyobunko-lab.jp/app/suikeichuzu/en/",
+        "label": "url_en",
         "is_downloadable": false
       },
       {
@@ -729,7 +779,8 @@
       }
     ],
     "x-thumbnail": "/images/works/36900498.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "suikeichuzu"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/36900748",
@@ -764,8 +815,13 @@
     },
     "see_also": [
       {
-        "@id": "https://static.toyobunko-lab.jp/u-renja/",
+        "@id": "https://u-renja.toyobunko-lab.jp/",
         "label": "url",
+        "is_downloadable": false
+      },
+      {
+        "@id": "https://u-renja.toyobunko-lab.jp/en",
+        "label": "url_en",
         "is_downloadable": false
       },
       {
@@ -774,7 +830,8 @@
       }
     ],
     "x-thumbnail": "/images/works/36900748.jpg",
-    "x-thumbnail-source": "screenshot"
+    "x-thumbnail-source": "screenshot",
+    "x-ldas-id": "daizokyo"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/36900746",
@@ -809,8 +866,13 @@
     },
     "see_also": [
       {
-        "@id": "https://static.toyobunko-lab.jp/taishozo/",
+        "@id": "https://taishozo-teihonkohon.toyobunko-lab.jp/",
         "label": "url",
+        "is_downloadable": false
+      },
+      {
+        "@id": "https://taishozo-teihonkohon.toyobunko-lab.jp/en",
+        "label": "url_en",
         "is_downloadable": false
       },
       {
@@ -819,7 +881,8 @@
       }
     ],
     "x-thumbnail": "/images/works/36900746.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "taishozo-teihon"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/36900545",
@@ -853,6 +916,11 @@
         "is_downloadable": false
       },
       {
+        "@id": "https://genji-ai.web.app/en",
+        "label": "url_en",
+        "is_downloadable": false
+      },
+      {
         "@id": "https://api.researchmap.jp/nakamura.satoru/research_projects/32708239",
         "label": "rm:research_project_id"
       },
@@ -862,7 +930,8 @@
       }
     ],
     "x-thumbnail": "/images/works/36900545.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "genji-ai"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/36900554",
@@ -903,6 +972,11 @@
         "is_downloadable": false
       },
       {
+        "@id": "https://shibusawa-dlab.github.io/app1/en/",
+        "label": "url_en",
+        "is_downloadable": false
+      },
+      {
         "@id": "https://api.researchmap.jp/nakamura.satoru/research_projects/32708239",
         "label": "rm:research_project_id"
       },
@@ -912,7 +986,8 @@
       }
     ],
     "x-thumbnail": "/images/works/36900554.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "shibusawa"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/36900540",
@@ -941,7 +1016,7 @@
     },
     "see_also": [
       {
-        "@id": "https://genji.dl.itc.u-tokyo.ac.jp/",
+        "@id": "https://genji.lib.u-tokyo.ac.jp/",
         "label": "url",
         "is_downloadable": false
       },
@@ -955,7 +1030,8 @@
       }
     ],
     "x-thumbnail": "/images/works/36900540.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "digital-genji"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/24601597",
@@ -989,13 +1065,14 @@
     },
     "see_also": [
       {
-        "@id": "https://kunshujo.dl.itc.u-tokyo.ac.jp",
+        "@id": "https://kunshujo.dl.itc.u-tokyo.ac.jp/",
         "label": "url",
         "is_downloadable": false
       }
     ],
     "x-thumbnail": "/images/works/24601597.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "kunshujo"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/6330241",
@@ -1083,7 +1160,8 @@
       }
     ],
     "x-thumbnail": "/images/works/6330239.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "low-carbon-sedb"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/6330237",
@@ -1127,13 +1205,19 @@
     },
     "see_also": [
       {
-        "@id": "http://gazo.dl.itc.u-tokyo.ac.jp/hiraga2/",
+        "@id": "https://da.dl.itc.u-tokyo.ac.jp/portal/collection/hiraga",
         "label": "url",
+        "is_downloadable": false
+      },
+      {
+        "@id": "https://da.dl.itc.u-tokyo.ac.jp/portal/en/collection/hiraga",
+        "label": "url_en",
         "is_downloadable": false
       }
     ],
     "x-thumbnail": "/images/works/6330237.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "hiraga"
   },
   {
     "@id": "https://api.researchmap.jp/nakamura.satoru/works/6330238",
@@ -1216,7 +1300,8 @@
     "x-local-id": "ldas-playgrounds",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: playgrounds)",
     "x-thumbnail": "/images/works/ldas-playgrounds.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "playgrounds"
   },
   {
     "@type": "works",
@@ -1258,7 +1343,8 @@
     "x-local-id": "ldas-morrison",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: morrison)",
     "x-thumbnail": "/images/works/ldas-morrison.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "morrison"
   },
   {
     "@type": "works",
@@ -1300,7 +1386,8 @@
     "x-local-id": "ldas-kanseki",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: kanseki)",
     "x-thumbnail": "/images/works/ldas-kanseki.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "kanseki"
   },
   {
     "@type": "works",
@@ -1342,7 +1429,8 @@
     "x-local-id": "ldas-vellum",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: vellum)",
     "x-thumbnail": "/images/works/ldas-vellum.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "vellum"
   },
   {
     "@type": "works",
@@ -1384,7 +1472,8 @@
     "x-local-id": "ldas-epidemic",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: epidemic)",
     "x-thumbnail": "/images/works/ldas-epidemic.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "epidemic"
   },
   {
     "@type": "works",
@@ -1421,7 +1510,8 @@
     "x-local-id": "ldas-media-repository",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: media-repository)",
     "x-thumbnail": "/images/works/ldas-media-repository.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "media-repository"
   },
   {
     "@type": "works",
@@ -1463,7 +1553,8 @@
     "x-local-id": "ldas-butten-shoshi",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: butten-shoshi)",
     "x-thumbnail": "/images/works/ldas-butten-shoshi.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "butten-shoshi"
   },
   {
     "@type": "works",
@@ -1500,7 +1591,8 @@
     "x-local-id": "ldas-daiminchiri",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: daiminchiri)",
     "x-thumbnail": "/images/works/ldas-daiminchiri.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "daiminchiri"
   },
   {
     "@type": "works",
@@ -1542,7 +1634,8 @@
     "x-local-id": "ldas-utokyo-portal",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: utokyo-portal)",
     "x-thumbnail": "/images/works/ldas-utokyo-portal.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "utokyo-portal"
   },
   {
     "@type": "works",
@@ -1579,7 +1672,8 @@
     "x-local-id": "ldas-kouigenji",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: kouigenji)",
     "x-thumbnail": "/images/works/ldas-kouigenji.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "kouigenji"
   },
   {
     "@type": "works",
@@ -1621,7 +1715,8 @@
     "x-local-id": "ldas-kanokp",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: kanokp)",
     "x-thumbnail": "/images/works/ldas-kanokp.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "kanokp"
   },
   {
     "@type": "works",
@@ -1658,7 +1753,8 @@
     "x-local-id": "ldas-nihonzu",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: nihonzu)",
     "x-thumbnail": "/images/works/ldas-nihonzu.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "nihonzu"
   },
   {
     "@type": "works",
@@ -1695,7 +1791,8 @@
     "x-local-id": "ldas-shouke-ryukyu",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: shouke-ryukyu)",
     "x-thumbnail": "/images/works/ldas-shouke-ryukyu.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "shouke-ryukyu"
   },
   {
     "@type": "works",
@@ -1732,7 +1829,8 @@
     "x-local-id": "ldas-zenseki",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: zenseki)",
     "x-thumbnail": "/images/works/ldas-zenseki.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "zenseki"
   },
   {
     "@type": "works",
@@ -1774,7 +1872,8 @@
     "x-local-id": "ldas-dip-s",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: dip-s)",
     "x-thumbnail": "/images/works/ldas-dip-s.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "dip-s"
   },
   {
     "@type": "works",
@@ -1811,7 +1910,8 @@
     "x-local-id": "ldas-piranesi",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: piranesi)",
     "x-thumbnail": "/images/works/ldas-piranesi.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "piranesi"
   },
   {
     "@type": "works",
@@ -1848,7 +1948,8 @@
     "x-local-id": "ldas-shelley",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: shelley)",
     "x-thumbnail": "/images/works/ldas-shelley.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "shelley"
   },
   {
     "@type": "works",
@@ -1885,7 +1986,8 @@
     "x-local-id": "ldas-kaishi",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: kaishi)",
     "x-thumbnail": "/images/works/ldas-kaishi.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "kaishi"
   },
   {
     "@type": "works",
@@ -1922,7 +2024,8 @@
     "x-local-id": "ldas-ogai",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: ogai)",
     "x-thumbnail": "/images/works/ldas-ogai.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "ogai"
   },
   {
     "@type": "works",
@@ -1959,7 +2062,8 @@
     "x-local-id": "ldas-portal-posters",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: portal-posters)",
     "x-thumbnail": "/images/works/ldas-portal-posters.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "portal-posters"
   },
   {
     "@type": "works",
@@ -2001,7 +2105,8 @@
     "x-local-id": "ldas-hi-dc",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: hi-dc)",
     "x-thumbnail": "/images/works/ldas-hi-dc.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "hi-dc"
   },
   {
     "@type": "works",
@@ -2030,7 +2135,7 @@
     },
     "see_also": [
       {
-        "@id": "https://shoen.vercel.app",
+        "@id": "https://shoen.ldas.jp",
         "label": "url",
         "is_downloadable": false
       }
@@ -2038,7 +2143,8 @@
     "x-local-id": "ldas-shoen-lod",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: shoen-lod)",
     "x-thumbnail": "/images/works/ldas-shoen-lod.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "shoen-lod"
   },
   {
     "@type": "works",
@@ -2080,7 +2186,8 @@
     "x-local-id": "ldas-cultural-japan",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: cultural-japan)",
     "x-thumbnail": "/images/works/ldas-cultural-japan.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "cultural-japan"
   },
   {
     "@type": "works",
@@ -2122,7 +2229,8 @@
     "x-local-id": "ldas-webcat-plus",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: webcat-plus)",
     "x-thumbnail": "/images/works/ldas-webcat-plus.jpg",
-    "x-thumbnail-source": "screenshot"
+    "x-thumbnail-source": "screenshot",
+    "x-ldas-id": "webcat-plus"
   },
   {
     "@type": "works",
@@ -2164,7 +2272,8 @@
     "x-local-id": "ldas-rekion",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: rekion)",
     "x-thumbnail": "/images/works/ldas-rekion.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "rekion"
   },
   {
     "@type": "works",
@@ -2206,7 +2315,8 @@
     "x-local-id": "ldas-moeller",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: moeller)",
     "x-thumbnail": "/images/works/ldas-moeller.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "moeller"
   },
   {
     "@type": "works",
@@ -2248,7 +2358,8 @@
     "x-local-id": "ldas-literary-map",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: literary-map)",
     "x-thumbnail": "/images/works/ldas-literary-map.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "literary-map"
   },
   {
     "@type": "works",
@@ -2277,12 +2388,12 @@
     },
     "see_also": [
       {
-        "@id": "https://odgenji.vercel.app/ja/",
+        "@id": "https://odgenji.ldas.jp/ja/",
         "label": "url",
         "is_downloadable": false
       },
       {
-        "@id": "https://odgenji.vercel.app/en/",
+        "@id": "https://odgenji.ldas.jp/en/",
         "label": "url_en",
         "is_downloadable": false
       }
@@ -2290,7 +2401,8 @@
     "x-local-id": "ldas-odgenji",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: odgenji)",
     "x-thumbnail": "/images/works/ldas-odgenji.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "odgenji"
   },
   {
     "@type": "works",
@@ -2312,22 +2424,20 @@
       ]
     },
     "from_date": "2016-10",
-    "to_date": "9999",
+    "to_date": "2026-11",
     "description": {
       "ja": "1984年に谷根千工房が創刊した地域雑誌『谷中・根津・千駄木』1〜10号と関連資料のデジタルアーカイブ。IIIF で公開し、既存の IIIF ビューアから直接閲覧できる。",
       "en": "Digital archive of issues 1–10 of the local magazine \"Yanaka, Nezu, Sendagi\" (1984–) and related materials, published through IIIF and viewable in any IIIF viewer."
     },
-    "see_also": [
-      {
-        "@id": "https://nakamura196.github.io/lda/",
-        "label": "url",
-        "is_downloadable": false
-      }
-    ],
+    "see_also": [],
     "x-local-id": "ldas-yanesen",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: yanesen)",
     "x-thumbnail": "/images/works/ldas-yanesen.jpg",
-    "x-thumbnail-source": "og:image"
+    "x-thumbnail-source": "og:image",
+    "x-ldas-id": "yanesen",
+    "x-former-url": [
+      "https://nakamura196.github.io/lda/"
+    ]
   },
   {
     "@type": "works",
@@ -2364,7 +2474,8 @@
     "x-local-id": "ldas-chusai",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: chusai)",
     "x-thumbnail": "/images/works/ldas-chusai.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "chusai"
   },
   {
     "@type": "works",
@@ -2401,7 +2512,8 @@
     "x-local-id": "ldas-domesday",
     "x-source": "https://ldas.jp/ja/projects/ (works.ts id: domesday)",
     "x-thumbnail": "/images/works/ldas-domesday.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "domesday"
   },
   {
     "@type": "works",
@@ -2443,7 +2555,8 @@
     "x-local-id": "ldas-kotenOCR",
     "x-source": "https://ldas.jp/ja/tools/ (id: kotenOCR)",
     "x-thumbnail": "/images/works/ldas-kotenOCR.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "kotenOCR"
   },
   {
     "@type": "works",
@@ -2485,7 +2598,8 @@
     "x-local-id": "ldas-iiifAR",
     "x-source": "https://ldas.jp/ja/tools/ (id: iiifAR)",
     "x-thumbnail": "/images/works/ldas-iiifAR.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "iiifAR"
   },
   {
     "@type": "works",
@@ -2507,25 +2621,22 @@
       ]
     },
     "from_date": "2026-03",
-    "to_date": "9999",
+    "to_date": "2026-11",
     "description": {
       "ja": "IIIF対応画像を原寸大で体験できるWebXRビューア。和室空間に画像を実寸配置し、VRヘッドセットやブラウザ上で閲覧できる。",
       "en": "WebXR viewer displaying IIIF-compatible images at full scale. Experience cultural resources in a virtual Japanese room via VR headset or browser."
     },
-    "see_also": [
-      {
-        "@id": "https://iiif-vr-next.vercel.app/",
-        "label": "url",
-        "is_downloadable": false
-      },
-      {
-        "@id": "https://github.com/nakamura196/iiif-vr-next",
-        "label": "url",
-        "is_downloadable": false
-      }
-    ],
+    "see_also": [],
     "x-local-id": "ldas-edoVR",
-    "x-source": "https://ldas.jp/ja/tools/ (id: edoVR)"
+    "x-source": "https://ldas.jp/ja/tools/ (id: edoVR)",
+    "x-ldas-id": "edoVR",
+    "x-former-url": [
+      "https://iiif-vr-next.vercel.app/"
+    ],
+    "x-successor": {
+      "name": "IIIF Kasane",
+      "url": "https://kasane.ldas.jp/"
+    }
   },
   {
     "@type": "works",
@@ -2567,7 +2678,8 @@
     "x-local-id": "ldas-mirador",
     "x-source": "https://ldas.jp/ja/tools/ (id: mirador)",
     "x-thumbnail": "/images/works/ldas-mirador.jpg",
-    "x-thumbnail-source": "screenshot"
+    "x-thumbnail-source": "screenshot",
+    "x-ldas-id": "mirador"
   },
   {
     "@type": "works",
@@ -2589,27 +2701,24 @@
       ]
     },
     "from_date": "2026-03",
-    "to_date": "9999",
+    "to_date": "2026-11",
     "description": {
       "ja": "IIIF画像上にAI生成動画（Google Veo）をオーバーレイ表示するビューア。百鬼夜行図の妖怪たちが動き出す。空間音声・日英アノテーション対応。",
       "en": "Viewer overlaying AI-generated videos (Google Veo) onto IIIF images. Brings Hyakki Yagyō scroll creatures to life with spatial audio and bilingual annotations."
     },
-    "see_also": [
-      {
-        "@id": "https://anim.ldas.jp/",
-        "label": "url",
-        "is_downloadable": false
-      },
-      {
-        "@id": "https://github.com/nakamura196/iiif-animated-viewer",
-        "label": "url",
-        "is_downloadable": false
-      }
-    ],
+    "see_also": [],
     "x-local-id": "ldas-iiifAnimated",
     "x-source": "https://ldas.jp/ja/tools/ (id: iiifAnimated)",
     "x-thumbnail": "/images/works/ldas-iiifAnimated.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "iiifAnimated",
+    "x-former-url": [
+      "https://anim.ldas.jp/"
+    ],
+    "x-successor": {
+      "name": "IIIF Kasane",
+      "url": "https://kasane.ldas.jp/"
+    }
   },
   {
     "@type": "works",
@@ -2651,7 +2760,8 @@
     "x-local-id": "ldas-omekaSThemes",
     "x-source": "https://ldas.jp/ja/tools/ (id: omekaSThemes)",
     "x-thumbnail": "/images/works/ldas-omekaSThemes.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "omekaSThemes"
   },
   {
     "@type": "works",
@@ -2680,18 +2790,21 @@
     },
     "see_also": [
       {
-        "@id": "https://nakamura196-ndlkotenocr-lite-iiif.hf.space/",
-        "label": "url",
-        "is_downloadable": false
-      },
-      {
         "@id": "https://github.com/nakamura196/ndlocr-lite-spaces",
         "label": "url",
         "is_downloadable": false
       }
     ],
     "x-local-id": "ldas-ndlkotenIIIF",
-    "x-source": "https://ldas.jp/ja/tools/ (id: ndlkotenIIIF)"
+    "x-source": "https://ldas.jp/ja/tools/ (id: ndlkotenIIIF)",
+    "x-ldas-id": "ndlkotenIIIF",
+    "x-former-url": [
+      "https://nakamura196-ndlkotenocr-lite-iiif.hf.space/"
+    ],
+    "x-successor": {
+      "name": "IIIF Kasane",
+      "url": "https://kasane.ldas.jp/"
+    }
   },
   {
     "@type": "works",
@@ -2713,17 +2826,12 @@
       ]
     },
     "from_date": "2025-05",
-    "to_date": "9999",
+    "to_date": "2026-11",
     "description": {
       "ja": "DTS（Distributed Text Services）APIを使用してテキストコレクションを閲覧・検索できるアプリ。",
       "en": "Application for browsing and searching text collections using the DTS (Distributed Text Services) API."
     },
     "see_also": [
-      {
-        "@id": "https://dtsview.ldas.jp/",
-        "label": "url",
-        "is_downloadable": false
-      },
       {
         "@id": "https://github.com/nakamura196/dts-viewer",
         "label": "url",
@@ -2733,7 +2841,15 @@
     "x-local-id": "ldas-dtsViewer",
     "x-source": "https://ldas.jp/ja/tools/ (id: dtsViewer)",
     "x-thumbnail": "/images/works/ldas-dtsViewer.jpg",
-    "x-thumbnail-source": "screenshot"
+    "x-thumbnail-source": "screenshot",
+    "x-ldas-id": "dtsViewer",
+    "x-former-url": [
+      "https://dtsview.ldas.jp/"
+    ],
+    "x-successor": {
+      "name": "Awase",
+      "url": "https://awase.ldas.jp/dts/"
+    }
   },
   {
     "@type": "works",
@@ -2775,7 +2891,8 @@
     "x-local-id": "ldas-iiifAnnotator",
     "x-source": "https://ldas.jp/ja/tools/ (id: iiifAnnotator)",
     "x-thumbnail": "/images/works/ldas-iiifAnnotator.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "iiifAnnotator"
   },
   {
     "@type": "works",
@@ -2797,19 +2914,14 @@
       ]
     },
     "from_date": "2025-07",
-    "to_date": "9999",
+    "to_date": "2026-11",
     "description": {
       "ja": "IIIFマニフェストに基づいた3Dモデルの表示とアノテーション機能を提供するビューアアプリケーション。Three.js使用。",
       "en": "Viewer providing 3D model display and annotation based on IIIF manifests. Built with Three.js."
     },
     "see_also": [
       {
-        "@id": "https://3d.ldas.jp",
-        "label": "url",
-        "is_downloadable": false
-      },
-      {
-        "@id": "https://github.com/nakamura196/iiif-3d-viewer",
+        "@id": "https://github.com/nakamura196/iiif-kasane",
         "label": "url",
         "is_downloadable": false
       }
@@ -2817,7 +2929,15 @@
     "x-local-id": "ldas-iiif3dViewer",
     "x-source": "https://ldas.jp/ja/tools/ (id: iiif3dViewer)",
     "x-thumbnail": "/images/works/ldas-iiif3dViewer.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "iiif3dViewer",
+    "x-former-url": [
+      "https://3d.ldas.jp"
+    ],
+    "x-successor": {
+      "name": "IIIF Kasane",
+      "url": "https://kasane.ldas.jp/"
+    }
   },
   {
     "@type": "works",
@@ -2839,17 +2959,12 @@
       ]
     },
     "from_date": "2025-08",
-    "to_date": "9999",
+    "to_date": "2026-11",
     "description": {
       "ja": "IIIF Georeference Extensionに対応したビューア。IIIFマニフェストに記述されたジオリファレンス情報を地図上に可視化。",
       "en": "Viewer supporting the IIIF Georeference Extension. Visualizes georeferencing data from IIIF manifests on a map."
     },
     "see_also": [
-      {
-        "@id": "https://geo.ldas.jp/",
-        "label": "url",
-        "is_downloadable": false
-      },
       {
         "@id": "https://github.com/nakamura196/iiif_geo",
         "label": "url",
@@ -2859,7 +2974,15 @@
     "x-local-id": "ldas-iiifGeoViewer",
     "x-source": "https://ldas.jp/ja/tools/ (id: iiifGeoViewer)",
     "x-thumbnail": "/images/works/ldas-iiifGeoViewer.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "iiifGeoViewer",
+    "x-former-url": [
+      "https://geo.ldas.jp/"
+    ],
+    "x-successor": {
+      "name": "IIIF Kasane",
+      "url": "https://kasane.ldas.jp/"
+    }
   },
   {
     "@type": "works",
@@ -2881,22 +3004,20 @@
       ]
     },
     "from_date": "2025-08",
-    "to_date": "9999",
+    "to_date": "2026-11",
     "description": {
       "ja": "画像をまとめて整理・公開・共有できるサービス。国際規格IIIF対応で、AWS上でスケーラブルに運用。",
       "en": "Service for organizing, publishing, and sharing image collections. IIIF-compliant, scalably operated on AWS."
     },
-    "see_also": [
-      {
-        "@id": "https://pocket.webcatplus.jp",
-        "label": "url",
-        "is_downloadable": false
-      }
-    ],
+    "see_also": [],
     "x-local-id": "ldas-imageCollection",
     "x-source": "https://ldas.jp/ja/tools/ (id: imageCollection)",
     "x-thumbnail": "/images/works/ldas-imageCollection.jpg",
-    "x-thumbnail-source": "screenshot"
+    "x-thumbnail-source": "screenshot",
+    "x-ldas-id": "imageCollection",
+    "x-former-url": [
+      "https://pocket.webcatplus.jp"
+    ]
   },
   {
     "@type": "works",
@@ -2925,11 +3046,6 @@
     },
     "see_also": [
       {
-        "@id": "https://nkol.vercel.app/ja/",
-        "label": "url",
-        "is_downloadable": false
-      },
-      {
         "@id": "https://github.com/nakamura196/ndlkotenocr-lite",
         "label": "url",
         "is_downloadable": false
@@ -2938,7 +3054,15 @@
     "x-local-id": "ldas-ndlOcrLite",
     "x-source": "https://ldas.jp/ja/tools/ (id: ndlOcrLite)",
     "x-thumbnail": "/images/works/ldas-ndlOcrLite.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "ndlOcrLite",
+    "x-former-url": [
+      "https://nkol.vercel.app/ja/"
+    ],
+    "x-successor": {
+      "name": "IIIF Kasane",
+      "url": "https://kasane.ldas.jp/"
+    }
   },
   {
     "@type": "works",
@@ -2960,27 +3084,24 @@
       ]
     },
     "from_date": "2025-10",
-    "to_date": "9999",
+    "to_date": "2026-11",
     "description": {
       "ja": "IIIF Presentation API v3対応のアノテーションビューアー。大量のアノテーションをマーカークラスタリングで効率的に表示。",
       "en": "IIIF Presentation API v3 annotation viewer with marker clustering for large annotation sets. Includes virtual scroll and search."
     },
-    "see_also": [
-      {
-        "@id": "https://iiif-annotation-viewer.vercel.app/",
-        "label": "url",
-        "is_downloadable": false
-      },
-      {
-        "@id": "https://github.com/nakamura196/iiif-annotation-viewer",
-        "label": "url",
-        "is_downloadable": false
-      }
-    ],
+    "see_also": [],
     "x-local-id": "ldas-iiifAnnoViewer",
     "x-source": "https://ldas.jp/ja/tools/ (id: iiifAnnoViewer)",
     "x-thumbnail": "/images/works/ldas-iiifAnnoViewer.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "iiifAnnoViewer",
+    "x-former-url": [
+      "https://iiif-annotation-viewer.vercel.app/"
+    ],
+    "x-successor": {
+      "name": "IIIF Kasane",
+      "url": "https://kasane.ldas.jp/"
+    }
   },
   {
     "@type": "works",
@@ -3007,17 +3128,15 @@
       "ja": "Insta360 X5の360度動画とGPXファイルのGPSデータを同期して再生。360度映像と位置情報を地図上でリアルタイム可視化。",
       "en": "Syncs 360-degree video from Insta360 X5 with GPX GPS data. Real-time visualization of 360-degree footage and location on a map."
     },
-    "see_also": [
-      {
-        "@id": "https://insta360-viewer.vercel.app/",
-        "label": "url",
-        "is_downloadable": false
-      }
-    ],
+    "see_also": [],
     "x-local-id": "ldas-youtubeGPS",
     "x-source": "https://ldas.jp/ja/tools/ (id: youtubeGPS)",
     "x-thumbnail": "/images/works/ldas-youtubeGPS.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "youtubeGPS",
+    "x-former-url": [
+      "https://insta360-viewer.vercel.app/"
+    ]
   },
   {
     "@type": "works",
@@ -3049,17 +3168,13 @@
         "@id": "https://dlm.ldas.jp/ja",
         "label": "url",
         "is_downloadable": false
-      },
-      {
-        "@id": "https://github.com/nakamura196/digital-literary-map",
-        "label": "url",
-        "is_downloadable": false
       }
     ],
     "x-local-id": "ldas-dlitMapExperimental",
     "x-source": "https://ldas.jp/ja/tools/ (id: dlitMapExperimental)",
     "x-thumbnail": "/images/works/ldas-dlitMapExperimental.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "dlitMapExperimental"
   },
   {
     "@type": "works",
@@ -3094,7 +3209,8 @@
       }
     ],
     "x-local-id": "ldas-kyozai",
-    "x-source": "https://ldas.jp/ja/tools/ (id: kyozai)"
+    "x-source": "https://ldas.jp/ja/tools/ (id: kyozai)",
+    "x-ldas-id": "kyozai"
   },
   {
     "@type": "works",
@@ -3136,7 +3252,8 @@
     "x-local-id": "ldas-csvViewer",
     "x-source": "https://ldas.jp/ja/tools/ (id: csvViewer)",
     "x-thumbnail": "/images/works/ldas-csvViewer.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "csvViewer"
   },
   {
     "@type": "works",
@@ -3178,7 +3295,8 @@
     "x-local-id": "ldas-localOCR",
     "x-source": "https://ldas.jp/ja/tools/ (id: localOCR)",
     "x-thumbnail": "/images/works/ldas-localOCR.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "localOCR"
   },
   {
     "@type": "works",
@@ -3220,7 +3338,8 @@
     "x-local-id": "ldas-archivalPackager",
     "x-source": "https://ldas.jp/ja/tools/ (id: archivalPackager)",
     "x-thumbnail": "/images/works/ldas-archivalPackager.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "archivalPackager"
   },
   {
     "@type": "works",
@@ -3249,7 +3368,7 @@
     },
     "see_also": [
       {
-        "@id": "https://browser.ldas.jp/",
+        "@id": "https://musubi.ldas.jp/",
         "label": "url",
         "is_downloadable": false
       },
@@ -3262,6 +3381,7 @@
     "x-local-id": "ldas-ldBrowser",
     "x-source": "https://ldas.jp/ja/tools/ (id: ldBrowser)",
     "x-thumbnail": "/images/works/ldas-ldBrowser.jpg",
-    "x-thumbnail-source": "ldas.jp works.ts"
+    "x-thumbnail-source": "ldas.jp works.ts",
+    "x-ldas-id": "ldBrowser"
   }
 ]

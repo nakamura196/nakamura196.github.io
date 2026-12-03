@@ -13,10 +13,10 @@ url: https://genji.dl.itc.u-tokyo.ac.jp/
 
 ## 作品
 
-- [デジタル源氏物語](https://genji.dl.itc.u-tokyo.ac.jp/) 2019-11
+- [デジタル源氏物語](https://genji.lib.u-tokyo.ac.jp/) 2019-11
 - [校異源氏物語テキストDB（TEI/XML、LOD、DTS、IIIF）](https://kouigenjimonogatari.github.io/) 2019-11
 - [デジタル源氏物語（AI画像検索版）](https://genji-ai.web.app/) 2021-04
-- [OdGenji — 嗅覚データベース](https://odgenji.vercel.app/ja/) 2025-10
+- [OdGenji — 嗅覚データベース](https://odgenji.ldas.jp/ja/) 2025-10
 
 ## 関連する研究費
 

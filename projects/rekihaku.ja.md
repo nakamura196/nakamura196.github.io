@@ -14,7 +14,7 @@ url: https://www.rekihaku.ac.jp/
 ## 作品
 
 - [デジタル延喜式](https://khirin-t.rekihaku.ac.jp/engishiki/) 2022-04
-- [nihuBridge LOD / 荘園関係DB LOD](https://shoen.vercel.app) 2024-09
+- [nihuBridge LOD / 荘園関係DB LOD](https://shoen.ldas.jp) 2024-09
 
 ## 根拠
 

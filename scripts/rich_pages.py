@@ -488,6 +488,11 @@ def _links(e, lg):
             out.append(link_a(u))
     if it.get("x-url") and it["x-url"] not in " ".join(out):
         out.append(link_a(it["x-url"]))
+    # A work whose public run ended and was merged into another (from ldas.jp).
+    succ = it.get("x-successor") or {}
+    if succ.get("url"):
+        name = succ.get("name") or succ["url"]
+        out.append(link_a(succ["url"], f"{name} に統合" if lg == "ja" else f"Merged into {name}"))
     return "<br>".join(out)
 
 

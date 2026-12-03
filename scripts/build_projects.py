@@ -51,6 +51,9 @@ def work_ids():
         if w.get("x-local-id"):
             for s in w.get("see_also", []):
                 ids[s["@id"].rstrip("/")] = w["x-local-id"]
+            # Ended works keep their old web URLs here (see import_ldas_works.py).
+            for u in w.get("x-former-url", []):
+                ids.setdefault(u.rstrip("/"), w["x-local-id"])
     return ids
 
 

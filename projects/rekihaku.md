@@ -14,7 +14,7 @@ Structured the *Engishiki* text in TEI and built its viewer with IIIF images. Bu
 ## Outputs
 
 - [Digital *Engishiki*](https://khirin-t.rekihaku.ac.jp/engishiki/) 2022-04
-- [nihuBridge LOD — Shōen Database](https://shoen.vercel.app) 2024-09
+- [nihuBridge LOD — Shōen Database](https://shoen.ldas.jp) 2024-09
 
 ## Evidence
 
