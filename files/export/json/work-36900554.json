@@ -36,6 +36,11 @@
    "is_downloadable": false
   },
   {
+   "@id": "https://shibusawa-dlab.github.io/app1/en/",
+   "label": "url_en",
+   "is_downloadable": false
+  },
+  {
    "@id": "https://api.researchmap.jp/nakamura.satoru/research_projects/32708239",
    "label": "rm:research_project_id"
   },

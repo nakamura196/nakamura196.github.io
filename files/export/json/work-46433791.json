@@ -28,6 +28,11 @@
    "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/glossary/",
    "label": "url",
    "is_downloadable": false
+  },
+  {
+   "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/glossary/en/",
+   "label": "url_en",
+   "is_downloadable": false
   }
  ]
 }

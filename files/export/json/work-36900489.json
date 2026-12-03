@@ -31,8 +31,13 @@
  },
  "see_also": [
   {
-   "@id": "https://www.hi.u-tokyo.ac.jp/collection/degitalgallary/wakozukan/",
+   "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/wakozukan/",
    "label": "url",
+   "is_downloadable": false
+  },
+  {
+   "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/wakozukan/en/",
+   "label": "url_en",
    "is_downloadable": false
   },
   {

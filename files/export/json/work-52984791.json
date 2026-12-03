@@ -31,9 +31,9 @@
  "to_date": "9999",
  "see_also": [
   {
-   "@id": "https://uparl-suikoden.vercel.app/",
-   "is_downloadable": false,
-   "label": "url"
+   "@id": "https://suikoden.ldas.jp/",
+   "label": "url",
+   "is_downloadable": false
   }
  ]
 }

@@ -76,17 +76,17 @@
       "x-outputs": [
         {
           "name": "Original and Collated Texts Database of the *Taishō Shinshū Daizōkyō*",
-          "url": "https://static.toyobunko-lab.jp/taishozo/",
+          "url": "https://taishozo-teihonkohon.toyobunko-lab.jp/",
           "startDate": "2021-07"
         },
         {
           "name": "Catalogue Database of the Jiaxing Canon held by Yurenja (formerly Zōjōji Hōonzō)",
-          "url": "https://static.toyobunko-lab.jp/u-renja/",
+          "url": "https://u-renja.toyobunko-lab.jp/",
           "startDate": "2021-07"
         },
         {
           "name": "Toyo Bunko *Shuijingzhu* Maps Database",
-          "url": "https://static.toyobunko-lab.jp/suikeichuzu/",
+          "url": "https://toyobunko-lab.jp/app/suikeichuzu/",
           "startDate": "2021-11"
         },
         {
@@ -151,7 +151,7 @@
         },
         {
           "name": "nihuBridge LOD — Shōen Database",
-          "url": "https://shoen.vercel.app",
+          "url": "https://shoen.ldas.jp",
           "startDate": "2024-09",
           "x-local-id": "ldas-shoen-lod"
         }
@@ -273,7 +273,7 @@
       "x-outputs": [
         {
           "name": "Digital Tale of Genji",
-          "url": "https://genji.dl.itc.u-tokyo.ac.jp/",
+          "url": "https://genji.lib.u-tokyo.ac.jp/",
           "startDate": "2019-11"
         },
         {
@@ -289,7 +289,7 @@
         },
         {
           "name": "OdGenji — Olfactory Database for *The Tale of Genji*",
-          "url": "https://odgenji.vercel.app/ja/",
+          "url": "https://odgenji.ldas.jp/ja/",
           "startDate": "2025-10",
           "x-local-id": "ldas-odgenji"
         }
@@ -313,7 +313,7 @@
         "Paper: 中村覚・田村隆・永崎研宣「デジタル源氏物語（AI画像検索版）」2022-02 — IPSJ Yamashita SIG Research Award 2022",
         "Talk: 田村隆・中村覚・中村美里・永崎研宣「「デジタル源氏物語」の構築と展開」2020-11",
         "Awards to the study group: 59th Japan Association of National University Libraries Award (2024-06); Digital Archive Japan Award 2025 (2025-08)",
-        "Site, \"About Digital Tale of Genji\": supported by JSPS KAKENHI 19K20626; the University of Tokyo General Library copy was digitized by the UTokyo Digital Archives Project (https://genji.dl.itc.u-tokyo.ac.jp/)"
+        "Site, \"About Digital Tale of Genji\": supported by JSPS KAKENHI 19K20626; the University of Tokyo General Library copy was digitized by the UTokyo Digital Archives Project (https://genji.lib.u-tokyo.ac.jp/)"
       ]
     }
   ]

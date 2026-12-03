@@ -82,7 +82,7 @@
       "creatorsJa": "中村覚",
       "startDate": "2026-10",
       "endDate": "",
-      "url": "https://browser.ldas.jp/",
+      "url": "https://musubi.ldas.jp/",
       "description": "Enter a URI and the browser itself fetches the Linked Data and shows it as tables and graphs you can follow link by link. Reads Turtle, N-Triples, TriG, JSON-LD and RDF/XML, plus JSON-LD, microdata and RDFa embedded in HTML. Inspired by Masahide Kanzaki's LD Browser, rebuilt to run without a server.",
       "descriptionJa": "URI を入れると、その Linked Data をブラウザだけで取りに行き、表とグラフにしてたどれる。Turtle・N-Triples・TriG・JSON-LD・RDF/XML のほか、HTML に埋め込まれた JSON-LD・microdata・RDFa も読む。神崎正英氏の LD Browser に着想を得て、サーバを使わない形で作り直した。",
       "thumbnail": "/images/works/ldas-ldBrowser.jpg"
@@ -142,7 +142,7 @@
       "creatorsJa": "中村覚",
       "startDate": "2026-04",
       "endDate": "",
-      "url": "https://toyo-bunko.github.io/tei-tools/",
+      "url": "https://tei-tools.toyobunko-lab.jp/",
       "description": "",
       "descriptionJa": "",
       "thumbnail": "/images/works/53693694.jpg"
@@ -154,7 +154,7 @@
       "creatorsJa": "中村覚",
       "startDate": "2026-03",
       "endDate": "",
-      "url": "https://uparl-suikoden.vercel.app/",
+      "url": "https://suikoden.ldas.jp/",
       "description": "",
       "descriptionJa": "",
       "thumbnail": "/images/works/52984791.jpg"
@@ -165,8 +165,8 @@
       "creators": "Satoru Nakamura",
       "creatorsJa": "中村覚",
       "startDate": "2026-03",
-      "endDate": "",
-      "url": "https://25-h01244.vercel.app/tei-3d-viewer",
+      "endDate": "2026-11",
+      "url": "",
       "description": "",
       "descriptionJa": "",
       "thumbnail": "/images/works/52982867.jpg"
@@ -237,8 +237,8 @@
       "creators": "Satoru Nakamura",
       "creatorsJa": "中村覚",
       "startDate": "2026-03",
-      "endDate": "",
-      "url": "https://iiif-vr-next.vercel.app/",
+      "endDate": "2026-11",
+      "url": "",
       "description": "WebXR viewer displaying IIIF-compatible images at full scale. Experience cultural resources in a virtual Japanese room via VR headset or browser.",
       "descriptionJa": "IIIF対応画像を原寸大で体験できるWebXRビューア。和室空間に画像を実寸配置し、VRヘッドセットやブラウザ上で閲覧できる。"
     },
@@ -260,8 +260,8 @@
       "creators": "Satoru Nakamura",
       "creatorsJa": "中村覚",
       "startDate": "2026-03",
-      "endDate": "",
-      "url": "https://anim.ldas.jp/",
+      "endDate": "2026-11",
+      "url": "",
       "description": "Viewer overlaying AI-generated videos (Google Veo) onto IIIF images. Brings Hyakki Yagyō scroll creatures to life with spatial audio and bilingual annotations.",
       "descriptionJa": "IIIF画像上にAI生成動画（Google Veo）をオーバーレイ表示するビューア。百鬼夜行図の妖怪たちが動き出す。空間音声・日英アノテーション対応。",
       "thumbnail": "/images/works/ldas-iiifAnimated.jpg"
@@ -309,7 +309,7 @@
       "creatorsJa": "中村覚",
       "startDate": "2025-11",
       "endDate": "2026-09",
-      "url": "https://insta360-viewer.vercel.app/",
+      "url": "",
       "description": "Syncs 360-degree video from Insta360 X5 with GPX GPS data. Real-time visualization of 360-degree footage and location on a map.",
       "descriptionJa": "Insta360 X5の360度動画とGPXファイルのGPSデータを同期して再生。360度映像と位置情報を地図上でリアルタイム可視化。",
       "thumbnail": "/images/works/ldas-youtubeGPS.jpg"
@@ -321,7 +321,7 @@
       "creatorsJa": "中村覚",
       "startDate": "2025-10",
       "endDate": "",
-      "url": "https://odgenji.vercel.app/ja/",
+      "url": "https://odgenji.ldas.jp/ja/",
       "description": "Database collecting olfactory expressions in The Tale of Genji.",
       "descriptionJa": "『源氏物語』における香り・嗅覚表現を体系的に収録・公開するデータベース。",
       "thumbnail": "/images/works/ldas-odgenji.jpg"
@@ -332,8 +332,8 @@
       "creators": "Satoru Nakamura",
       "creatorsJa": "中村覚",
       "startDate": "2025-10",
-      "endDate": "",
-      "url": "https://iiif-annotation-viewer.vercel.app/",
+      "endDate": "2026-11",
+      "url": "",
       "description": "IIIF Presentation API v3 annotation viewer with marker clustering for large annotation sets. Includes virtual scroll and search.",
       "descriptionJa": "IIIF Presentation API v3対応のアノテーションビューアー。大量のアノテーションをマーカークラスタリングで効率的に表示。",
       "thumbnail": "/images/works/ldas-iiifAnnoViewer.jpg"
@@ -344,8 +344,8 @@
       "creators": "Satoru Nakamura",
       "creatorsJa": "中村覚",
       "startDate": "2025-08",
-      "endDate": "",
-      "url": "https://geo.ldas.jp/",
+      "endDate": "2026-11",
+      "url": "https://github.com/nakamura196/iiif_geo",
       "description": "Viewer supporting the IIIF Georeference Extension. Visualizes georeferencing data from IIIF manifests on a map.",
       "descriptionJa": "IIIF Georeference Extensionに対応したビューア。IIIFマニフェストに記述されたジオリファレンス情報を地図上に可視化。",
       "thumbnail": "/images/works/ldas-iiifGeoViewer.jpg"
@@ -356,8 +356,8 @@
       "creators": "Satoru Nakamura",
       "creatorsJa": "中村覚",
       "startDate": "2025-08",
-      "endDate": "",
-      "url": "https://pocket.webcatplus.jp",
+      "endDate": "2026-11",
+      "url": "",
       "description": "Service for organizing, publishing, and sharing image collections. IIIF-compliant, scalably operated on AWS.",
       "descriptionJa": "画像をまとめて整理・公開・共有できるサービス。国際規格IIIF対応で、AWS上でスケーラブルに運用。",
       "thumbnail": "/images/works/ldas-imageCollection.jpg"
@@ -369,7 +369,7 @@
       "creatorsJa": "中村覚",
       "startDate": "2025-08",
       "endDate": "2026-09",
-      "url": "https://nkol.vercel.app/ja/",
+      "url": "https://github.com/nakamura196/ndlkotenocr-lite",
       "description": "Next.js port of NDL Koten OCR-lite. Browser-friendly interface for kuzushiji (classical cursive) OCR.",
       "descriptionJa": "NDL古典籍OCR-liteのNext.js移植版。くずし字OCRをブラウザから手軽に利用できるインターフェースを提供。",
       "thumbnail": "/images/works/ldas-ndlOcrLite.jpg"
@@ -380,8 +380,8 @@
       "creators": "Satoru Nakamura",
       "creatorsJa": "中村覚",
       "startDate": "2025-07",
-      "endDate": "",
-      "url": "https://3d.ldas.jp",
+      "endDate": "2026-11",
+      "url": "https://github.com/nakamura196/iiif-kasane",
       "description": "Viewer providing 3D model display and annotation based on IIIF manifests. Built with Three.js.",
       "descriptionJa": "IIIFマニフェストに基づいた3Dモデルの表示とアノテーション機能を提供するビューアアプリケーション。Three.js使用。",
       "thumbnail": "/images/works/ldas-iiif3dViewer.jpg"
@@ -393,7 +393,7 @@
       "creatorsJa": "中村覚",
       "startDate": "2025-05",
       "endDate": "2026-09",
-      "url": "https://nakamura196-ndlkotenocr-lite-iiif.hf.space/",
+      "url": "https://github.com/nakamura196/ndlocr-lite-spaces",
       "description": "Tool that runs NDL classical script OCR on all images in a manifest by entering an IIIF manifest URL.",
       "descriptionJa": "IIIFマニフェストURLを入力することで、マニフェスト内の全画像に対してNDL古典籍OCRを実行するツール。"
     },
@@ -403,8 +403,8 @@
       "creators": "Satoru Nakamura",
       "creatorsJa": "中村覚",
       "startDate": "2025-05",
-      "endDate": "",
-      "url": "https://dtsview.ldas.jp/",
+      "endDate": "2026-11",
+      "url": "https://github.com/nakamura196/dts-viewer",
       "description": "Application for browsing and searching text collections using the DTS (Distributed Text Services) API.",
       "descriptionJa": "DTS（Distributed Text Services）APIを使用してテキストコレクションを閲覧・検索できるアプリ。",
       "thumbnail": "/images/works/ldas-dtsViewer.jpg"
@@ -476,7 +476,7 @@
       "creatorsJa": "中村覚",
       "startDate": "2024-09",
       "endDate": "",
-      "url": "https://shoen.vercel.app",
+      "url": "https://shoen.ldas.jp",
       "description": "Site providing National Museum of Japanese History database data in LOD format via the nihuBridge platform.",
       "descriptionJa": "人間文化研究機構のnihuBridgeから国立歴史民俗博物館のデータベースをLOD形式で提供するサイト。",
       "thumbnail": "/images/works/ldas-shoen-lod.jpg"
@@ -547,7 +547,7 @@
       "creatorsJa": "飯田賢穂, 中村覚, 淵田仁",
       "startDate": "2023-12-03",
       "endDate": "",
-      "url": "https://timeline-ashen.vercel.app/",
+      "url": "https://ge-viewer.ldas.jp",
       "description": "",
       "descriptionJa": "",
       "thumbnail": "/images/works/46433855.jpg"
@@ -571,7 +571,7 @@
       "creatorsJa": "大井将生, 中村覚",
       "startDate": "2023-10-11",
       "endDate": "",
-      "url": "https://sukilam-educational-metadata.vercel.app/",
+      "url": "https://sukilam.ldas.jp/",
       "description": "",
       "descriptionJa": "",
       "thumbnail": "/images/works/46433835.jpg"
@@ -727,7 +727,7 @@
       "creatorsJa": "東京大学史料編纂所",
       "startDate": "2021-12-03",
       "endDate": "",
-      "url": "https://www.hi.u-tokyo.ac.jp/collection/degitalgallary/wakozukan/",
+      "url": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/wakozukan/",
       "description": "",
       "descriptionJa": "",
       "thumbnail": "/images/works/36900489.jpg"
@@ -739,7 +739,7 @@
       "creatorsJa": "東京大学史料編纂所",
       "startDate": "2021-12-03",
       "endDate": "",
-      "url": "https://www.hi.u-tokyo.ac.jp/collection/degitalgallary/ryukyu/",
+      "url": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/ryukyu/",
       "description": "",
       "descriptionJa": "",
       "thumbnail": "/images/works/36900486.jpg"
@@ -751,7 +751,7 @@
       "creatorsJa": "東洋文庫",
       "startDate": "2021-11-10",
       "endDate": "",
-      "url": "https://static.toyobunko-lab.jp/suikeichuzu/",
+      "url": "https://toyobunko-lab.jp/app/suikeichuzu/",
       "description": "",
       "descriptionJa": "",
       "thumbnail": "/images/works/36900498.jpg"
@@ -763,7 +763,7 @@
       "creatorsJa": "東洋文庫",
       "startDate": "2021-07-06",
       "endDate": "",
-      "url": "https://static.toyobunko-lab.jp/u-renja/",
+      "url": "https://u-renja.toyobunko-lab.jp/",
       "description": "",
       "descriptionJa": "",
       "thumbnail": "/images/works/36900748.jpg"
@@ -775,7 +775,7 @@
       "creatorsJa": "東洋文庫",
       "startDate": "2021-07-06",
       "endDate": "",
-      "url": "https://static.toyobunko-lab.jp/taishozo/",
+      "url": "https://taishozo-teihonkohon.toyobunko-lab.jp/",
       "description": "",
       "descriptionJa": "",
       "thumbnail": "/images/works/36900746.jpg"
@@ -871,7 +871,7 @@
       "creatorsJa": "",
       "startDate": "2019-11-29",
       "endDate": "",
-      "url": "https://genji.dl.itc.u-tokyo.ac.jp/",
+      "url": "https://genji.lib.u-tokyo.ac.jp/",
       "description": "",
       "descriptionJa": "",
       "thumbnail": "/images/works/36900540.jpg"
@@ -919,7 +919,7 @@
       "creatorsJa": "東京大学学術資産アーカイブ化推進室",
       "startDate": "2019-01-16",
       "endDate": "",
-      "url": "https://kunshujo.dl.itc.u-tokyo.ac.jp",
+      "url": "https://kunshujo.dl.itc.u-tokyo.ac.jp/",
       "description": "明治時代の博物学者である田中芳男が収集した、幕末から大正時代にかけてのパンフレットや商品ラベルなどを貼り込んだ膨大なスクラップブックである『捃拾帖』の内容検索を可能としたシステム。東京大学史料編纂所で作成された書誌データと、東京大学デジタルアーカイブズ構築事業でデジタル化した画像データをIIIF Curation Platformを用いて統合させることにより、『捃拾帖』(第1帖から第18帖)に貼り込まれた資料（以下、貼り込み資料）1点ごとの年代や内容に基づく資料検索を可能とした。その他、「歴史地名データ」を用いた地図へのマッピングや、深層学習を用いた貼り込み資料の自動抽出などにも取り組んでいる。本システムは静的サイトとして構築し、GitHub Pagesを用いて公開している。これにより、サーバ管理などの運用コストを下げ、長期的に運用可能なシステムを目指している。",
       "descriptionJa": "明治時代の博物学者である田中芳男が収集した、幕末から大正時代にかけてのパンフレットや商品ラベルなどを貼り込んだ膨大なスクラップブックである『捃拾帖』の内容検索を可能としたシステム。東京大学史料編纂所で作成された書誌データと、東京大学デジタルアーカイブズ構築事業でデジタル化した画像データをIIIF Curation Platformを用いて統合させることにより、『捃拾帖』(第1帖から第18帖)に貼り込まれた資料（以下、貼り込み資料）1点ごとの年代や内容に基づく資料検索を可能とした。その他、「歴史地名データ」を用いた地図へのマッピングや、深層学習を用いた貼り込み資料の自動抽出などにも取り組んでいる。本システムは静的サイトとして構築し、GitHub Pagesを用いて公開している。これにより、サーバ管理などの運用コストを下げ、長期的に運用可能なシステムを目指している。",
       "thumbnail": "/images/works/24601597.jpg"
@@ -954,8 +954,8 @@
       "creators": "Satoru Nakamura",
       "creatorsJa": "中村覚",
       "startDate": "2016-10",
-      "endDate": "",
-      "url": "https://nakamura196.github.io/lda/",
+      "endDate": "2026-11",
+      "url": "",
       "description": "Digital archive of issues 1–10 of the local magazine \"Yanaka, Nezu, Sendagi\" (1984–) and related materials, published through IIIF and viewable in any IIIF viewer.",
       "descriptionJa": "1984年に谷根千工房が創刊した地域雑誌『谷中・根津・千駄木』1〜10号と関連資料のデジタルアーカイブ。IIIF で公開し、既存の IIIF ビューアから直接閲覧できる。",
       "thumbnail": "/images/works/ldas-yanesen.jpg"
@@ -979,7 +979,7 @@
       "creatorsJa": "中村 覚",
       "startDate": "2014-10-10",
       "endDate": "2019-06-14",
-      "url": "http://gazo.dl.itc.u-tokyo.ac.jp/hiraga2/",
+      "url": "https://da.dl.itc.u-tokyo.ac.jp/portal/collection/hiraga",
       "description": "海軍造船官であった故平賀譲（ひらが・ゆずる：海軍造船中将・第13代東京帝国大学総長）の遺した艦艇計画・建造関係の技術資料を中心とする資料を公開するデジタルアーカイブ。2014年5月にセキュリティ上の問題のため一旦閉鎖したが、ソフトウェアを全面的に改定することでセキュリティ問題を解決し、2014年10月10日に再公開した。この時のシステム構築、およびその後の運用とシステムリプレイス（Omeka Classicの利用）を担当した。2019年6月14日からは「東京大学学術資産等アーカイブズ共用サーバ」上での公開に移行した。",
       "descriptionJa": "海軍造船官であった故平賀譲（ひらが・ゆずる：海軍造船中将・第13代東京帝国大学総長）の遺した艦艇計画・建造関係の技術資料を中心とする資料を公開するデジタルアーカイブ。2014年5月にセキュリティ上の問題のため一旦閉鎖したが、ソフトウェアを全面的に改定することでセキュリティ問題を解決し、2014年10月10日に再公開した。この時のシステム構築、およびその後の運用とシステムリプレイス（Omeka Classicの利用）を担当した。2019年6月14日からは「東京大学学術資産等アーカイブズ共用サーバ」上での公開に移行した。",
       "thumbnail": "/images/works/6330237.jpg"

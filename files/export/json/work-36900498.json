@@ -30,8 +30,13 @@
  },
  "see_also": [
   {
-   "@id": "https://static.toyobunko-lab.jp/suikeichuzu/",
+   "@id": "https://toyobunko-lab.jp/app/suikeichuzu/",
    "label": "url",
+   "is_downloadable": false
+  },
+  {
+   "@id": "https://toyobunko-lab.jp/app/suikeichuzu/en/",
+   "label": "url_en",
    "is_downloadable": false
   },
   {

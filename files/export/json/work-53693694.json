@@ -36,7 +36,12 @@
  },
  "see_also": [
   {
-   "@id": "https://toyo-bunko.github.io/tei-tools/",
+   "@id": "https://tei-tools.toyobunko-lab.jp/",
+   "label": "url",
+   "is_downloadable": false
+  },
+  {
+   "@id": "https://github.com/toyo-bunko/tei-tools",
    "label": "url",
    "is_downloadable": false
   },

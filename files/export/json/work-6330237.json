@@ -39,8 +39,13 @@
  },
  "see_also": [
   {
-   "@id": "http://gazo.dl.itc.u-tokyo.ac.jp/hiraga2/",
+   "@id": "https://da.dl.itc.u-tokyo.ac.jp/portal/collection/hiraga",
    "label": "url",
+   "is_downloadable": false
+  },
+  {
+   "@id": "https://da.dl.itc.u-tokyo.ac.jp/portal/en/collection/hiraga",
+   "label": "url_en",
    "is_downloadable": false
   }
  ]

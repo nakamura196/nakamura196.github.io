@@ -18,21 +18,10 @@
   ]
  },
  "from_date": "2026-03",
- "to_date": "9999",
+ "to_date": "2026-11",
  "description": {
   "ja": "IIIF対応画像を原寸大で体験できるWebXRビューア。和室空間に画像を実寸配置し、VRヘッドセットやブラウザ上で閲覧できる。",
   "en": "WebXR viewer displaying IIIF-compatible images at full scale. Experience cultural resources in a virtual Japanese room via VR headset or browser."
  },
- "see_also": [
-  {
-   "@id": "https://iiif-vr-next.vercel.app/",
-   "label": "url",
-   "is_downloadable": false
-  },
-  {
-   "@id": "https://github.com/nakamura196/iiif-vr-next",
-   "label": "url",
-   "is_downloadable": false
-  }
- ]
+ "see_also": []
 }

@@ -25,12 +25,12 @@
  },
  "see_also": [
   {
-   "@id": "https://odgenji.vercel.app/ja/",
+   "@id": "https://odgenji.ldas.jp/ja/",
    "label": "url",
    "is_downloadable": false
   },
   {
-   "@id": "https://odgenji.vercel.app/en/",
+   "@id": "https://odgenji.ldas.jp/en/",
    "label": "url_en",
    "is_downloadable": false
   }

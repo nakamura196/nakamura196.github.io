@@ -28,18 +28,13 @@
   ]
  },
  "from_date": "2026-03",
- "to_date": "9999",
+ "to_date": "2026-11",
  "identifiers": {
   "rm:research_project_id": [
    "50040755"
   ]
  },
  "see_also": [
-  {
-   "@id": "https://25-h01244.vercel.app/tei-3d-viewer",
-   "label": "url",
-   "is_downloadable": false
-  },
   {
    "@id": "https://api.researchmap.jp/nakamura.satoru/research_projects/50040755",
    "label": "rm:research_project_id"

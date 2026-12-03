@@ -25,11 +25,6 @@
  },
  "see_also": [
   {
-   "@id": "https://nkol.vercel.app/ja/",
-   "label": "url",
-   "is_downloadable": false
-  },
-  {
    "@id": "https://github.com/nakamura196/ndlkotenocr-lite",
    "label": "url",
    "is_downloadable": false

@@ -28,11 +28,6 @@
    "@id": "https://dlm.ldas.jp/ja",
    "label": "url",
    "is_downloadable": false
-  },
-  {
-   "@id": "https://github.com/nakamura196/digital-literary-map",
-   "label": "url",
-   "is_downloadable": false
   }
  ]
 }

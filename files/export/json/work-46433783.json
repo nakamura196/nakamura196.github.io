@@ -28,6 +28,11 @@
    "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/ryukyu_miyakonojo/",
    "label": "url",
    "is_downloadable": false
+  },
+  {
+   "@id": "https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/ryukyu_miyakonojo/en/",
+   "label": "url_en",
+   "is_downloadable": false
   }
  ]
 }

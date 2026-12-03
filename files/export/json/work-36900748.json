@@ -30,8 +30,13 @@
  },
  "see_also": [
   {
-   "@id": "https://static.toyobunko-lab.jp/u-renja/",
+   "@id": "https://u-renja.toyobunko-lab.jp/",
    "label": "url",
+   "is_downloadable": false
+  },
+  {
+   "@id": "https://u-renja.toyobunko-lab.jp/en",
+   "label": "url_en",
    "is_downloadable": false
   },
   {
