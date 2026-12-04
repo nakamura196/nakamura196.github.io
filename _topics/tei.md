@@ -5,7 +5,7 @@ order: 4
 permalink: /topics/tei/
 alt_url: /ja/topics/tei/
 summary: "Encoding historical texts with the Text Encoding Initiative Guidelines: Awase, the Digital Tale of Genji, Digital Engishiki, Digital Suikoden, the Shibusawa Eiichi Diary, DTS APIs and CETEIcean."
-projects: [Awase, TEI/OCR Editor, TEI Genetic Editions Viewer, Digital Tale of Genji, Digital Engishiki, Digital Suikoden]
+projects: [Awase, Utsushi, TEI Genetic Editions Viewer, Digital Tale of Genji, Digital Engishiki, Digital Suikoden, Shibusawa Eiichi Diary]
 ---
 
 The Text Encoding Initiative (TEI) Guidelines are the common way to encode texts for research in XML: not only the words, but variant readings between manuscripts, people and places, speakers, and links to page images. A TEI text can be reused, searched and displayed in many ways long after the first website is gone. I have encoded Japanese and Chinese classics in TEI and built tools to read them.
@@ -19,13 +19,13 @@ The Text Encoding Initiative (TEI) Guidelines are the common way to encode texts
   <figcaption markdown="span">Awase: chapter 1 ("Kiritsubo") of the *Kōi Genji Monogatari* in vertical writing. Dotted marks in the text show where manuscripts differ; the right pane lists the variant readings for each place. ([Open this view](https://awase.ldas.jp/en/viewer/?u=https%3A%2F%2Ftei-eaj.github.io%2Fkoui%2Fdata%2F01_with_wit_images.xml&dir=v))</figcaption>
 </figure>
 
-## TEI/OCR Editor
+## Utsushi
 
-The [TEI/OCR Editor](https://tei-editor.ldas.jp/) is a web editor for transcribing digitized materials in TEI/XML. It shows the IIIF page image next to the text, runs OCR in the browser, and lets you draw and correct the zones and lines that tie each part of the transcription to its place on the page.
+[Utsushi](https://tei-editor.ldas.jp/) (写し, "a copy made by hand"; formerly the TEI/OCR Editor) is a web editor for transcribing digitized materials in TEI/XML. It shows the IIIF page image next to the text, runs OCR in the browser, and lets you draw and correct the zones and lines that tie each part of the transcription to its place on the page ([GitHub](https://github.com/nakamura196/utsushi)).
 
 <figure>
-  <img src="/images/topics/tei-ocr-editor.jpg" alt="TEI/OCR Editor with transcribed lines on the left and the page image with numbered line zones on the right" loading="lazy">
-  <figcaption markdown="span">TEI/OCR Editor with its English sample: each transcribed line (left) is tied to a numbered zone on the page image (right). ([Open the sample](https://tei-editor.ldas.jp/en/editor?sample=english))</figcaption>
+  <img src="/images/topics/tei-utsushi.jpg" alt="Utsushi with transcribed lines on the left and the page image with numbered line zones on the right" loading="lazy">
+  <figcaption markdown="span">Utsushi with its English sample: each transcribed line (left) is tied to a numbered zone on the page image (right). ([Open the sample](https://tei-editor.ldas.jp/en/editor?sample=english))</figcaption>
 </figure>
 
 ## TEI Genetic Editions Viewer

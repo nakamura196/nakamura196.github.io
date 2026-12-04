@@ -5,7 +5,7 @@ order: 4
 permalink: /ja/topics/tei/
 alt_url: /topics/tei/
 summary: "TEI ガイドラインで古典や史料のテキストを構造化する。Awase、デジタル源氏物語、デジタル延喜式、デジタル水滸伝、渋沢栄一ダイアリー、DTS の API、CETEIcean。"
-projects: [Awase, TEI/OCR Editor, TEI Genetic Editions Viewer, デジタル源氏物語, デジタル延喜式, デジタル水滸伝]
+projects: [Awase, Utsushi, TEI Genetic Editions Viewer, デジタル源氏物語, デジタル延喜式, デジタル水滸伝, 渋沢栄一ダイアリー]
 ---
 
 TEI（Text Encoding Initiative）ガイドラインは、研究のためのテキストを XML で記述する共通の方法です。本文の文字だけでなく、写本どうしの異同、人物や場所、話し手、頁の画像との対応も記述できます。TEI で記述したテキストは、最初のウェブサイトが無くなった後も、検索や表示、別の用途に使い続けられます。日本と中国の古典を TEI で記述し、それを読むための道具を作っています。
@@ -19,13 +19,13 @@ TEI（Text Encoding Initiative）ガイドラインは、研究のためのテ�
   <figcaption markdown="span">Awase で『校異源氏物語』の桐壺巻を縦書きで表示したところ。本文の点線は諸本で読みが分かれる箇所で、右の欄にそれぞれの異文が並ぶ。（[この画面を開く](https://awase.ldas.jp/ja/viewer/?u=https%3A%2F%2Ftei-eaj.github.io%2Fkoui%2Fdata%2F01_with_wit_images.xml&dir=v)）</figcaption>
 </figure>
 
-## TEI/OCR Editor
+## Utsushi
 
-[TEI/OCR Editor](https://tei-editor.ldas.jp/) は、デジタル化した資料を TEI/XML で翻刻するためのウェブの編集画面です。IIIF の頁の画像を本文の隣に表示し、ブラウザの中で OCR を行い、翻刻の各部分を頁の上の位置と結び付ける領域（zone）と行を、描いたり直したりできます。
+[Utsushi](https://tei-editor.ldas.jp/)（写し。旧称 TEI/OCR Editor）は、デジタル化した資料を TEI/XML で翻刻するためのウェブの編集画面です。IIIF の頁の画像を本文の隣に表示し、ブラウザの中で OCR を行い、翻刻の各部分を頁の上の位置と結び付ける領域（zone）と行を、描いたり直したりできます（[GitHub](https://github.com/nakamura196/utsushi)）。
 
 <figure>
-  <img src="/images/topics/tei-ocr-editor.jpg" alt="左に翻刻した行、右に行ごとの領域に番号を付けたページ画像を並べた TEI/OCR エディタ" loading="lazy">
-  <figcaption markdown="span">TEI/OCR Editor の英語のサンプル。左の翻刻の各行が、右のページ画像の番号付きの領域と結び付いている。（[サンプルを開く](https://tei-editor.ldas.jp/en/editor?sample=english)）</figcaption>
+  <img src="/images/topics/tei-utsushi.jpg" alt="左に翻刻した行、右に行ごとの領域に番号を付けたページ画像を並べた Utsushi" loading="lazy">
+  <figcaption markdown="span">Utsushi の英語のサンプル。左の翻刻の各行が、右のページ画像の番号付きの領域と結び付いている。（[サンプルを開く](https://tei-editor.ldas.jp/en/editor?sample=english)）</figcaption>
 </figure>
 
 ## TEI Genetic Editions Viewer
