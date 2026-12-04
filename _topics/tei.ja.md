@@ -4,7 +4,7 @@ lang: ja
 order: 4
 permalink: /ja/topics/tei/
 alt_url: /topics/tei/
-summary: "TEI ガイドラインで古典のテキストを構造化する。Awase、デジタル源氏物語、デジタル延喜式、デジタル水滸伝、DTS の API、CETEIcean。"
+summary: "TEI ガイドラインで古典や史料のテキストを構造化する。Awase、デジタル源氏物語、デジタル延喜式、デジタル水滸伝、渋沢栄一ダイアリー、DTS の API、CETEIcean。"
 projects: [Awase, TEI/OCR Editor, TEI Genetic Editions Viewer, デジタル源氏物語, デジタル延喜式, デジタル水滸伝]
 ---
 
@@ -64,16 +64,30 @@ TEI（Text Encoding Initiative）ガイドラインは、研究のためのテ�
   <figcaption markdown="span">デジタル水滸伝。劉興我本の巻一の冒頭を、刊本の画像と並べて表示している。青い字は人名。（[この巻を開く](https://suikoden.ldas.jp/data/%E5%8A%89%E8%88%88%E6%88%91%E6%9C%AC%E5%B7%BB%E4%B8%80.html)）</figcaption>
 </figure>
 
+## 渋沢栄一ダイアリー
+
+[渋沢栄一ダイアリー](https://shibusawa-dlab.github.io/app1/)は、『渋沢栄一伝記資料』別巻第 1・第 2 に収められた渋沢栄一の日記（1868〜1930 年）と集会日時通知表を、TEI で公開するものです。国立歴史民俗博物館の総合資料学奨励研究（2020 年度）として、渋沢栄一記念財団とともに行いました。本文からの日付の抽出と、サイトの構築を担当しました。本文を TEI・HTML・PDF・EPUB で提供し、記述した情報からカレンダー・地図・人物のネットワーク・Ngram Viewer を作っています。
+
+<figure>
+  <img src="/images/topics/tei-shibusawa-calendar.jpg" alt="日記の年ごとの件数の棒グラフと、年と月の表が並ぶカレンダー" loading="lazy">
+  <figcaption markdown="span">渋沢栄一ダイアリーのカレンダー。TEI に記述した日付から、年ごとの件数（上）と月ごとの件数（表）を出している。（[カレンダーを開く](https://shibusawa-dlab.github.io/app1/calendar)）</figcaption>
+</figure>
+
 ## Distributed Text Services（DTS）
 
 [DTS](https://dtsapi.org/) は、テキストの一覧と、その一部（巻・歌・行など）を共通の方法で取り出すための API です。DTS に対応したビューワが 1 つあれば、多くのプロジェクトのテキストを読めます。上のプロジェクトのほか、次のサイトで DTS を公開しています。
 
 - 校異源氏物語テキストDB: オープンソースの TypeScript のサーバによる [DTS 1.0 の API](https://genji.ldas.jp/api/dts)（[GitHub](https://github.com/nakamura196/dts-typescript)）
 - デジタル延喜式・デジタル水滸伝: DTS の応答を静的な JSON ファイルとしてサイトに置き、サーバを使わない（[延喜式](https://khirin-t.rekihaku.ac.jp/engishiki/api/dts/index.json)、[水滸伝](https://suikoden.ldas.jp/api/dts/collections.json)）
-- [U-Renja](https://u-renja.toyobunko-lab.jp/)（東洋文庫）: 嘉興版大蔵経の OCR テキストを TEI で 1 冊ずつ公開し、IIIF マニフェストと結び付けている（[DTS](https://u-renja.toyobunko-lab.jp/api/dts)）
+- [U-Renja](https://u-renja.toyobunko-lab.jp/)（東洋文庫）: 嘉興版大蔵経の OCR テキストを TEI で 1 冊ずつ公開し、IIIF マニフェストと結び付けている（[DTS](https://u-renja.toyobunko-lab.jp/api/dts)）。サイトの翻刻ビューワ自体も、この API から 1 ページずつ本文を取って表示している
 - [東京大学附属図書館 狩野文庫](https://kanokp.lib.u-tokyo.ac.jp/)（[DTS](https://kanokp.lib.u-tokyo.ac.jp/api/dts)）
 - [dip-s](https://dip-s.lab.hi.u-tokyo.ac.jp/): 東京大学史料編纂所の史料集の OCR テキスト（[DTS](https://dip-s.lab.hi.u-tokyo.ac.jp/api/dts)）
 - [MEI viewer](https://github.com/nakamura196/mei-viewer): 楽譜の構造化データ（MEI）を、GitHub Pages 上の静的な DTS の API で公開（[DTS](https://nakamura196.github.io/mei-viewer/dts/index.json)）
+
+<figure>
+  <img src="/images/topics/tei-urenja-viewer.jpg" alt="左に縦書きの本文、右にページの画像を並べた U-Renja のビューワ" loading="lazy">
+  <figcaption markdown="span">U-Renja の翻刻ビューワ。左の本文は、サイトの DTS の API から 1 ページずつ取り、右の IIIF の画像と並べて表示している。（[このページを開く](https://u-renja.toyobunko-lab.jp/api/tei-viewer/001-01?canvas=https%3A%2F%2Fu-renja.toyobunko-lab.jp%2Fapi%2Fiiif%2F2%2F001-01%2Fcanvas%2Fp6)）</figcaption>
+</figure>
 
 読む側では、[Awase](https://awase.ldas.jp/) がどの DTS の入口でも開けます。
 

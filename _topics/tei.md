@@ -4,7 +4,7 @@ lang: en
 order: 4
 permalink: /topics/tei/
 alt_url: /ja/topics/tei/
-summary: "Encoding historical texts with the Text Encoding Initiative Guidelines: Awase, the Digital Tale of Genji, Digital Engishiki, Digital Suikoden, DTS APIs and CETEIcean."
+summary: "Encoding historical texts with the Text Encoding Initiative Guidelines: Awase, the Digital Tale of Genji, Digital Engishiki, Digital Suikoden, the Shibusawa Eiichi Diary, DTS APIs and CETEIcean."
 projects: [Awase, TEI/OCR Editor, TEI Genetic Editions Viewer, Digital Tale of Genji, Digital Engishiki, Digital Suikoden]
 ---
 
@@ -64,16 +64,30 @@ The [Digital Tale of Genji](https://genji.dl.itc.u-tokyo.ac.jp/) is a research p
   <figcaption markdown="span">Digital Suikoden: the opening of chapter 1 in the Liu Xingwo edition, text beside the printed page; names of people are highlighted in blue. ([Open this volume](https://suikoden.ldas.jp/data/%E5%8A%89%E8%88%88%E6%88%91%E6%9C%AC%E5%B7%BB%E4%B8%80.html))</figcaption>
 </figure>
 
+## Shibusawa Eiichi Diary
+
+The [Shibusawa Eiichi Diary](https://shibusawa-dlab.github.io/app1/en/) publishes in TEI the diaries (1868–1930) and meeting notices of the entrepreneur Shibusawa Eiichi, from supplementary volumes 1 and 2 of the *Shibusawa Eiichi Denki Shiryō*. It is the result of a 2020 research project at the National Museum of Japanese History, carried out with the Shibusawa Eiichi Memorial Foundation. I extracted the dates from the text and built the site. It offers the text as TEI, HTML, PDF and EPUB, and views built from the encoding: a calendar, a map, a network of people and an Ngram viewer.
+
+<figure>
+  <img src="/images/topics/tei-shibusawa-calendar.jpg" alt="Calendar with a bar chart of diary entries per year and a grid of years and months" loading="lazy">
+  <figcaption markdown="span">The calendar of the Shibusawa Eiichi Diary, built from the dates encoded in the TEI: entries per year (top) and per month (grid). ([Open the calendar](https://shibusawa-dlab.github.io/app1/calendar))</figcaption>
+</figure>
+
 ## Distributed Text Services (DTS)
 
 [DTS](https://dtsapi.org/) is an API for listing texts and retrieving their parts (a chapter, a poem, a line) in a standard way, so that one client can read texts from many projects. I publish DTS for the projects above and for others:
 
 - Kōi Genji Monogatari Text Database: a [DTS 1.0 API](https://genji.ldas.jp/api/dts) served by an open-source TypeScript server ([GitHub](https://github.com/nakamura196/dts-typescript))
 - Digital Engishiki and Digital Suikoden: the DTS responses are written out as static JSON files beside the site, so no server is needed ([Engishiki](https://khirin-t.rekihaku.ac.jp/engishiki/api/dts/index.json), [Suikoden](https://suikoden.ldas.jp/api/dts/collections.json))
-- [U-Renja](https://u-renja.toyobunko-lab.jp/) (Toyo Bunko): OCR text of the Jiaxing-edition Buddhist canon in TEI, one document per volume, linked to the IIIF manifests ([DTS](https://u-renja.toyobunko-lab.jp/api/dts))
+- [U-Renja](https://u-renja.toyobunko-lab.jp/) (Toyo Bunko): OCR text of the Jiaxing-edition Buddhist canon in TEI, one document per volume, linked to the IIIF manifests ([DTS](https://u-renja.toyobunko-lab.jp/api/dts)). The site's own transcription viewer is a DTS client: it fetches each page of text from this API
 - [Kanō Collection, University of Tokyo Library](https://kanokp.lib.u-tokyo.ac.jp/) ([DTS](https://kanokp.lib.u-tokyo.ac.jp/api/dts))
 - [dip-s](https://dip-s.lab.hi.u-tokyo.ac.jp/): OCR text of the printed source collections of the Historiographical Institute, University of Tokyo ([DTS](https://dip-s.lab.hi.u-tokyo.ac.jp/api/dts))
 - [MEI viewer](https://github.com/nakamura196/mei-viewer): music encoding (MEI) offered through a static DTS API on GitHub Pages ([DTS](https://nakamura196.github.io/mei-viewer/dts/index.json))
+
+<figure>
+  <img src="/images/topics/tei-urenja-viewer.jpg" alt="U-Renja viewer with vertical text on the left and the page image on the right" loading="lazy">
+  <figcaption markdown="span">The U-Renja transcription viewer. The text on the left is fetched page by page from the site's DTS API and shown beside the IIIF image. ([Open this page](https://u-renja.toyobunko-lab.jp/api/tei-viewer/001-01?canvas=https%3A%2F%2Fu-renja.toyobunko-lab.jp%2Fapi%2Fiiif%2F2%2F001-01%2Fcanvas%2Fp6))</figcaption>
+</figure>
 
 For reading, [Awase](https://awase.ldas.jp/) opens any DTS entry point.
 
