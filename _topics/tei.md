@@ -21,7 +21,7 @@ The Text Encoding Initiative (TEI) Guidelines are the common way to encode texts
 
 ## Utsushi
 
-[Utsushi](https://tei-editor.ldas.jp/) (写し, "a copy made by hand"; formerly the TEI/OCR Editor) is a web editor for transcribing digitized materials in TEI/XML. It shows the IIIF page image next to the text, runs OCR in the browser, and lets you draw and correct the zones and lines that tie each part of the transcription to its place on the page ([GitHub](https://github.com/nakamura196/utsushi)).
+[Utsushi](https://tei-editor.ldas.jp/) (写し, "a copy made by hand"; formerly the TEI/OCR Editor) is a web editor for transcribing digitized materials in TEI/XML. It shows the IIIF page image next to the text, runs OCR in the browser, and lets you draw and correct the zones and lines that tie each part of the transcription to its place on the page.
 
 <figure>
   <img src="/images/topics/tei-utsushi.jpg" alt="Utsushi with transcribed lines on the left and the page image with numbered line zones on the right" loading="lazy">

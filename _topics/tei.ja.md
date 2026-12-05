@@ -21,7 +21,7 @@ TEI（Text Encoding Initiative）ガイドラインは、研究のためのテ�
 
 ## Utsushi
 
-[Utsushi](https://tei-editor.ldas.jp/)（写し。旧称 TEI/OCR Editor）は、デジタル化した資料を TEI/XML で翻刻するためのウェブの編集画面です。IIIF の頁の画像を本文の隣に表示し、ブラウザの中で OCR を行い、翻刻の各部分を頁の上の位置と結び付ける領域（zone）と行を、描いたり直したりできます（[GitHub](https://github.com/nakamura196/utsushi)）。
+[Utsushi](https://tei-editor.ldas.jp/)（写し。旧称 TEI/OCR Editor）は、デジタル化した資料を TEI/XML で翻刻するためのウェブの編集画面です。IIIF の頁の画像を本文の隣に表示し、ブラウザの中で OCR を行い、翻刻の各部分を頁の上の位置と結び付ける領域（zone）と行を、描いたり直したりできます。
 
 <figure>
   <img src="/images/topics/tei-utsushi.jpg" alt="左に翻刻した行、右に行ごとの領域に番号を付けたページ画像を並べた Utsushi" loading="lazy">
