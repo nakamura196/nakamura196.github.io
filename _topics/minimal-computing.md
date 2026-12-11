@@ -8,7 +8,7 @@ summary: "Static sites that need no server and keep working for years: Collectio
 projects: [CollectionBuilder, archives-lite, Endings Project]
 ---
 
-Minimal computing means building digital projects with as few moving parts as possible: plain HTML files instead of a database and server, few external libraries, and data kept in open formats next to the site. Such sites cost almost nothing to host, can be copied anywhere, and keep working when the project's funding ends. Many digital archives in Japan run on servers that need constant upkeep, and close when that upkeep stops. I move sites to this model where I can.
+Minimal computing is a way of making and keeping digital work with only what is really needed, under limits of money, hardware, connectivity and staff. It has been discussed since around 2015, mainly in a [working group](https://go-dh.github.io/mincomp/) of GO::DH (Gil 2015; Sayers 2016; Risam and Gil 2022). In practice it often means plain HTML files instead of a database and server, few external libraries, and data kept in open formats next to the site. Such sites cost almost nothing to host, can be copied anywhere, and keep working when the project's funding ends. Many digital archives in Japan run on servers that need constant upkeep, and close when that upkeep stops. I move sites to this model where I can.
 
 ## CollectionBuilder
 
@@ -62,3 +62,13 @@ Texts can also be offered as an API without a server. Digital Engishiki and Digi
   <img src="/images/topics/mc-toyo-paper.jpg" alt="Top page of the Toyo Bunko Paper Analysis Database with a search box" loading="lazy">
   <figcaption markdown="span">The Toyo Bunko Paper Analysis Database after the move from Omeka S to CollectionBuilder. Search runs in the browser. ([Open the site](https://toyobunko-lab.jp/paper/))</figcaption>
 </figure>
+
+## References
+
+- Gil, Alex. 2015. “[The User, the Learner and the Machines We Make](https://go-dh.github.io/mincomp/thoughts/2015/05/21/user-vs-learner/).” *Minimal Computing* (GO::DH).
+- Sayers, Jentery. 2016. “[Minimal Definitions](https://go-dh.github.io/mincomp/thoughts/2016/10/02/minimal-definitions/).” *Minimal Computing* (GO::DH).
+- Risam, Roopika, and Alex Gil. 2022. “[Introduction: The Questions of Minimal Computing](https://dhq.digitalhumanities.org/vol/16/2/000646/000646.html).” *Digital Humanities Quarterly* 16 (2). https://doi.org/10.63744/b49fzhuz9hhz
+- Pelletier, Briar Rose. 2025. “[The MAPS Online Archive & Repository: Creating a Digital Twin of Community-Based Cultural Heritage with CollectionBuilder](https://doi.org/10.17928/jjadh.8.1_27).” *Journal of the Japanese Association for Digital Humanities* 8 (1): 27–40.
+- The Endings Project. 2023. “[Principles](https://endings.uvic.ca/principles.html).” Version 2.2.1, 2023-03-03.
+- Yokoyama, Setsuko. 2022. “[Mochitsu motaretsu OA](https://www.dhii.jp/DHM/dhm134-1)” (in Japanese). *Digital Humanities Monthly* 134 (part 1).
+- Murata, Yuna. 2025. “[E2826: Report on Digital Humanities 2025](https://current.ndl.go.jp/e2826)” (in Japanese). *Current Awareness-E* 509.

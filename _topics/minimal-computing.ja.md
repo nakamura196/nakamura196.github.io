@@ -8,7 +8,7 @@ summary: "サーバが要らず、何年も動き続ける静的なサイト。C
 projects: [CollectionBuilder, archives-lite, Endings Project]
 ---
 
-ミニマルコンピューティングは、できるだけ少ない仕組みでデジタルの成果を作る考え方です。データベースとサーバの代わりに素の HTML ファイルを使い、外部のライブラリへの依存を減らし、データは開かれた形式でサイトと一緒に置きます。こうしたサイトは配信の費用がほとんどかからず、どこへでも複製でき、プロジェクトの予算が尽きた後も動き続けます。日本のデジタルアーカイブの多くは、保守を続けないと動かないサーバの上にあり、保守が止まると閉じてしまいます。可能なところから、この形にサイトを移しています。
+ミニマルコンピューティング（minimal computing）は、資金・機材・回線・人手が限られた条件の中で、本当に必要なものだけを使ってデジタルの成果を作り、保ち続けるための考え方です。2015 年ごろから、国際的な DH の団体 GO::DH の[作業部会](https://go-dh.github.io/mincomp/)を中心に論じられてきました（Gil 2015; Sayers 2016; Risam and Gil 2022）。作り方としては、データベースとサーバの代わりに素の HTML ファイルを使い、外部のライブラリへの依存を減らし、データは開かれた形式でサイトと一緒に置きます。こうしたサイトは配信の費用がほとんどかからず、どこへでも複製でき、プロジェクトの予算が尽きた後も動き続けます。日本のデジタルアーカイブの多くは、保守を続けないと動かないサーバの上にあり、保守が止まると閉じてしまいます。可能なところから、この形にサイトを移しています。
 
 ## CollectionBuilder
 
@@ -62,3 +62,13 @@ projects: [CollectionBuilder, archives-lite, Endings Project]
   <img src="/images/topics/mc-toyo-paper.jpg" alt="検索欄のある東洋文庫 紙質分析データベースのトップページ" loading="lazy">
   <figcaption markdown="span">Omeka S から CollectionBuilder に移した東洋文庫 紙質分析データベース。検索はブラウザの中で動く。（[サイトを開く](https://toyobunko-lab.jp/paper/)）</figcaption>
 </figure>
+
+## 参考文献
+
+- Gil, Alex. 2015. “[The User, the Learner and the Machines We Make](https://go-dh.github.io/mincomp/thoughts/2015/05/21/user-vs-learner/).” *Minimal Computing* (GO::DH).
+- Sayers, Jentery. 2016. “[Minimal Definitions](https://go-dh.github.io/mincomp/thoughts/2016/10/02/minimal-definitions/).” *Minimal Computing* (GO::DH).
+- Risam, Roopika, and Alex Gil. 2022. “[Introduction: The Questions of Minimal Computing](https://dhq.digitalhumanities.org/vol/16/2/000646/000646.html).” *Digital Humanities Quarterly* 16 (2). https://doi.org/10.63744/b49fzhuz9hhz
+- Pelletier, Briar Rose. 2025. “[The MAPS Online Archive & Repository: Creating a Digital Twin of Community-Based Cultural Heritage with CollectionBuilder](https://doi.org/10.17928/jjadh.8.1_27).” *Journal of the Japanese Association for Digital Humanities* 8 (1): 27–40.
+- The Endings Project. 2023. “[Principles](https://endings.uvic.ca/principles.html).” Version 2.2.1, 2023-03-03.
+- 横山説子. 2022.「[モチツモタレツOA](https://www.dhii.jp/DHM/dhm134-1)」『人文情報学月報』134【前編】.
+- 村田祐菜. 2025.「[E2826 – 国際学術会議Digital Humanities 2025＜報告＞](https://current.ndl.go.jp/e2826)」『カレントアウェアネス-E』509.
