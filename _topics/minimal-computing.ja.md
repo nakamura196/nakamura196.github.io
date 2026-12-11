@@ -5,7 +5,7 @@ order: 2
 permalink: /ja/topics/minimal-computing/
 alt_url: /topics/minimal-computing/
 summary: "サーバが要らず、何年も動き続ける静的なサイト。CollectionBuilder と Endings の原則。"
-projects: [CollectionBuilder, Endings Project]
+projects: [CollectionBuilder, archives-lite, Endings Project]
 ---
 
 ミニマルコンピューティングは、できるだけ少ない仕組みでデジタルの成果を作る考え方です。データベースとサーバの代わりに素の HTML ファイルを使い、外部のライブラリへの依存を減らし、データは開かれた形式でサイトと一緒に置きます。こうしたサイトは配信の費用がほとんどかからず、どこへでも複製でき、プロジェクトの予算が尽きた後も動き続けます。日本のデジタルアーカイブの多くは、保守を続けないと動かないサーバの上にあり、保守が止まると閉じてしまいます。可能なところから、この形にサイトを移しています。
@@ -18,11 +18,19 @@ projects: [CollectionBuilder, Endings Project]
 - [static_iiif](https://github.com/nakamura196/static_iiif): サイトを組み立てるときに、IIIF のレベル 0 の画像ファイル（大きな画像だけタイルにする）と Presentation 3 のマニフェストを作る。その [CollectionBuilder 用アドオン](https://github.com/nakamura196/static-iiif_cb-add-on)は、Universal Viewer で表示する
 - [博物館風テーマ](https://github.com/nakamura196/cb-museum-theme): モダンと博物館風の見た目、ライト・ダークの切り替え
 - [CB-multilingual](https://nakamura196.github.io/cb-multilingual/): 複数の言語で公開するコレクションのためのテンプレート。画面の文言はすべて、言語ごとに 1 つのファイルから取る
+- [CollectionBuilder ドキュメント 日本語版](https://cb.ldas.jp/ja/): 公式ドキュメントを日本語に訳したもの。日本語のコレクションを作る手順（CJK 検索のアドオンを使う例）も加えている
 
 <figure>
   <img src="/images/topics/mc-cjk-search.jpg" alt="元の CollectionBuilder の検索と、CJK 検索の件数を並べた表" loading="lazy">
   <figcaption markdown="span">同じ 58 点の目録を 2 つの方法で検索した結果。元の CollectionBuilder の検索は前処理で漢字を消してしまうため「鳥瞰図」で 0 件、cjk_index の検索では 2 件見つかる。旧字と新字（圖と図）も同じものとして扱う。（[試す](https://nakamura196.github.io/cb-ja-demo/compare.html)）</figcaption>
 </figure>
+
+## archives-lite
+
+[archives-lite](https://github.com/nakamura196/archives-lite) は、アーカイブズの目録（階層記述）を公開するための軽い仕組みです。ArchivesSpace の中心の機能を、1 つの CSV ファイルから作る静的なサイトで置き換えます。ISAD(G) の項目による階層の記述、日本語の全文検索（ブラウザの中で動く）、IIIF の画像の表示、EAD3 の書き出しを備えています。目録を入力する管理画面も用意していますが、公開するサイトにはサーバが要りません。
+
+- [ドキュメント](https://nakamura196.github.io/archives-lite/)
+- [デモ](https://nakamura196.github.io/archives-lite-demo/): 国立公文書館デジタルアーカイブの目録データ（CC0）から、太政官・内閣関係の 4 つの資料群、28,074 件を 1 つの CSV ファイルにまとめて作った目録のサイト
 
 ## Endings Project
 
