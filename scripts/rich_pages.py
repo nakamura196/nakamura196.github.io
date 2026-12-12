@@ -969,6 +969,43 @@ def exports():
                                ", ".join((e["it"].get("identifiers") or {}).get("grant_number", [])), B.project_url(e["it"]), site + url(e, "en")])
 
 
+def theme_lists():
+    """Papers grouped by research theme (master/paper_themes.json), one include
+    per theme and language, for the Digital Humanities topic. Hand-picked papers
+    are shown; the rest of the theme sits in a <details>. A paper that has no
+    theme yet is only reported, so that the daily build keeps running."""
+    themes = json.loads((B.ROOT / "master" / "paper_themes.json").read_text(encoding="utf-8"))
+    papers = {e["id"]: e for e in E["paper"]}
+    seen = []
+    for t in themes:
+        seen += t["papers"]
+        members = [e for e in _sorted("paper") if e["id"] in t["papers"]]
+        picks = [papers[i] for i in t["picks"] if i in papers]
+        rest = [e for e in members if e not in picks]
+        for lg in ("en", "ja"):
+            def ol(es):
+                lis = []
+                for e in es:
+                    cite = e["cite_ja" if lg == "ja" else "cite"]
+                    cite = cite.replace(e["title"][lg], f'<a href="{esc(url(e, lg))}">{e["title"][lg]}</a>', 1)
+                    d = B.doi_url(e["it"].get("identifiers") or {})
+                    lis.append(f'<li class="rm-item">{cite}' + (f' <a class="rm-link" href="{esc(d)}">DOI</a>' if d else "") + "</li>")
+                return '<ol class="rm-list">' + "".join(lis) + "</ol>"
+            if picks:
+                label = f"ほかの論文 {len(rest)} 件" if lg == "ja" else f"{len(rest)} more papers"
+            else:
+                label = f"論文 {len(rest)} 件" if lg == "ja" else f"{len(rest)} papers"
+            out = (ol(picks) if picks else "") + (f"<details><summary>{label}</summary>{ol(rest)}</details>" if rest else "")
+            _write(B.ROOT / "_includes" / "gen" / f"theme-{t['id']}-{lg}.html", lq(out))
+    for i in sorted({i for i in seen if seen.count(i) > 1}):
+        print(f"  WARNING paper_themes.json: {i} is listed more than once")
+    for i in sorted(set(seen) - set(papers)):
+        print(f"  WARNING paper_themes.json: unknown paper {i}")
+    for i, e in papers.items():
+        if i not in seen:
+            print(f"  WARNING paper_themes.json: no theme for {i} ({e['title']['en']})")
+
+
 def finish():
     """Everything not written inline by build_site: ja pages, en work/grant/
     award pages, lists, coauthors, exports."""
@@ -987,5 +1024,5 @@ def finish():
                 front["permalink"] = url(e, lg)
                 B.write_md(gen / lg / f"{e['slug']}.html", front, body)
                 n += 1
-    lists(); coauthors_pages(); exports()
+    lists(); theme_lists(); coauthors_pages(); exports()
     print(f"  detail pages: {n} generated + {sum(len(E[k]) for k in ('paper','misc','book','talk'))} in collections")

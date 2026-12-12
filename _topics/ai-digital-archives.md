@@ -1,14 +1,15 @@
 ---
-title: "AI, Digital Archives and Digital Humanities"
+title: "AI and Digital Archives"
 lang: en
 order: 7
-permalink: /topics/ai-da-dh/
-alt_url: /ja/topics/ai-da-dh/
+permalink: /topics/ai-digital-archives/
+alt_url: /ja/topics/ai-digital-archives/
+redirect_from: /topics/ai-da-dh/
 summary: "Reading historical documents with AI on your own device, and a platform for publishing the results: KotenOCR, Local OCR and ArchiveBase."
-projects: [ArchiveBase, KotenOCR, Local OCR, Digital Literary Map]
+projects: [ArchiveBase, KotenOCR, Local OCR]
 ---
 
-AI can now read historical documents (OCR of handwritten and printed text), transcribe recordings, and extract people, places and dates. For digital archives and the humanities, the question is how to publish the results so that they can be checked, cited and reused, and how to keep the work affordable for small projects. My recent work brings what I have learned from IIIF, TEI and digital preservation into one platform.
+AI can now read historical documents (OCR of handwritten and printed text), transcribe recordings, and extract people, places and dates. For digital archives, the question is how to publish the results so that they can be checked, cited and reused, and how to keep the work affordable for small projects. My recent work brings what I have learned from IIIF, TEI and digital preservation into one platform.
 
 ## ArchiveBase
 
@@ -36,7 +37,3 @@ AI can now read historical documents (OCR of handwritten and printed text), tran
   <img src="/images/topics/ai-local-ocr-en.jpg" alt="Local OCR with a handwritten scroll on the left, its lines boxed, and the text of each line on the right" loading="lazy">
   <figcaption markdown="span">Local OCR on a Mac, reading *The Tale of the Bamboo Cutter* ([National Diet Library](https://dl.ndl.go.jp/pid/1287221)) with the NDL Koten OCR-Lite engine: the lines found on the image (left) and the text of each line, as read and before correction (right). ([About the app](https://lo.ldas.jp/))</figcaption>
 </figure>
-
-## Digital Literary Map of Japan (experimental)
-
-The [Digital Literary Map — Experimental](https://dlm.ldas.jp/ja) is a set of experimental tools for the Digital Literary Map of Japan: placing literary works and materials on a map, and searching them with AI through retrieval-augmented generation (RAG), which answers questions from the project's own documents and cites them.

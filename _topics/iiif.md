@@ -17,3 +17,7 @@ The International Image Interoperability Framework (IIIF) is a set of shared API
 ## IIIF Annotator
 
 [IIIF Annotator](https://anno.ldas.jp/) is a tool for adding annotations to IIIF images: you open an image, draw a region and write a note on it. It uses Annotorious v3, and saves the annotations so that they can be shared and reopened ([GitHub](https://github.com/nakamura196/iiif-annotator), [Works](/works/ldas-iiifAnnotator)).
+
+## Related papers
+
+See [Digital Humanities](/topics/digital-humanities/#image).
