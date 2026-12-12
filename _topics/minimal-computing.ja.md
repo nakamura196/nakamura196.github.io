@@ -25,6 +25,8 @@ projects: [CollectionBuilder, archives-lite, Endings Project]
   <figcaption markdown="span">同じ 58 点の目録を 2 つの方法で検索した結果。元の CollectionBuilder の検索は前処理で漢字を消してしまうため「鳥瞰図」で 0 件、cjk_index の検索では 2 件見つかる。旧字と新字（圖と図）も同じものとして扱う。（[試す](https://nakamura196.github.io/cb-ja-demo/compare.html)）</figcaption>
 </figure>
 
+{% include video.html id="me46kC3JU8Q" title="cjk_index — CollectionBuilder の日本語・中国語・韓国語検索（英語）" caption="cjk_index を CollectionBuilder で使う短い実演（英語）（[記事](https://tech.ldas.jp/ja/posts/collectionbuilder-cjk-index-search/)）" %}
+
 ## archives-lite
 
 [archives-lite](https://github.com/nakamura196/archives-lite) は、アーカイブズの目録（階層記述）を公開するための軽い仕組みです。ArchivesSpace の中心の機能を、1 つの CSV ファイルから作る静的なサイトで置き換えます。ISAD(G) の項目による階層の記述、日本語の全文検索（ブラウザの中で動く）、IIIF の画像の表示、EAD3 の書き出しを備えています。目録を入力する管理画面も用意していますが、公開するサイトにはサーバが要りません。

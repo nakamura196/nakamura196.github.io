@@ -25,6 +25,8 @@ Minimal computing is a way of making and keeping digital work with only what is 
   <figcaption markdown="span">The same 58 records searched in two ways. The original CollectionBuilder search finds nothing for 鳥瞰図 (bird's-eye view), because it drops kanji in preprocessing; the cjk_index search finds 2. It also matches old and new character forms (圖/図). ([Try it](https://nakamura196.github.io/cb-ja-demo/compare.html))</figcaption>
 </figure>
 
+{% include video.html id="me46kC3JU8Q" title="cjk_index — Japanese, Chinese and Korean Search for CollectionBuilder" caption="A short demo of cjk_index in CollectionBuilder ([Article](https://tech.ldas.jp/en/posts/collectionbuilder-cjk-index-search/))" %}
+
 ## archives-lite
 
 [archives-lite](https://github.com/nakamura196/archives-lite) is a lightweight system for publishing archival finding aids. It covers the core of ArchivesSpace with a static site built from a single CSV file: hierarchical description with ISAD(G) fields, Japanese full-text search that runs in the browser, IIIF images, and EAD3 export. An admin app for entering descriptions is included, but the public site needs no server.
