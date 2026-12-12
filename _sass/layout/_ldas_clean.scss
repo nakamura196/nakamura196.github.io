@@ -554,6 +554,38 @@ a:hover {
   border-radius: var(--global-radius);
 }
 
+/* Click-to-play videos (_includes/video.html, assets/js/yt-lite.js) */
+.yt-lite {
+  position: relative;
+  display: block;
+}
+
+.yt-lite::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 60px;
+  height: 42px;
+  margin: -21px 0 0 -30px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.75) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M8 5v14l11-7z'/%3E%3C/svg%3E") center / 28px no-repeat;
+}
+
+.yt-lite:hover::after,
+.yt-lite:focus-visible::after {
+  background-color: #c00;
+}
+
+.yt-lite__player {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: var(--global-radius);
+}
+
 .page__content figcaption {
   margin-top: 6px;
   color: var(--global-text-color-light);

@@ -1,0 +1,5 @@
+{% comment %} Click-to-play YouTube video with a local thumbnail. Parameters: id, title, caption (Markdown). Without JavaScript the thumbnail is a plain link to YouTube. Thumbnail: images/topics/videos/<id>.jpg {% endcomment %}
+<figure>
+<a class="yt-lite" href="https://www.youtube.com/watch?v={{ include.id }}" data-id="{{ include.id }}" data-title="{{ include.title | escape }}" aria-label="{% if page.lang == 'ja' %}動画を再生: {% else %}Play video: {% endif %}{{ include.title | escape }}"><img src="/images/topics/videos/{{ include.id }}.jpg" alt="" width="800" height="450" loading="lazy"></a>
+<figcaption>{{ include.caption | markdownify | remove: "<p>" | remove: "</p>" | strip }}</figcaption>
+</figure>
