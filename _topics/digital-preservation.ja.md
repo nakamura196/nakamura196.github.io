@@ -23,3 +23,7 @@ AIP が中身を本当に守れているかを確かめるため、[故障を注
 ## Archival Packager
 
 [Archival Packager](https://ap.ldas.jp/) は、デジタル資料から OAIS の情報パッケージ（SIP・AIP）を作る、macOS と Windows のアプリです。コマンドを打つ必要はありません。siegfried でファイル形式を同定し、ClamAV でウイルスを検査し、SHA-256 のチェックサムを記録して、METS・PREMIS のメタデータとともに BagIt のパッケージにまとめます。Archivematica が行う処理を必要としながら、そのためのサーバを運用できないアーカイブズや小さなプロジェクトのためのものです（[GitHub](https://github.com/nakamura196/archival-packager)）。
+
+## 関連する論文
+
+[デジタル人文学](/ja/topics/digital-humanities/#archive)の頁にまとめています。

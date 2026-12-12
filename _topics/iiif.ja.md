@@ -17,3 +17,7 @@ IIIF（International Image Interoperability Framework）は、画像などのメ
 ## IIIF Annotator
 
 [IIIF Annotator](https://anno.ldas.jp/) は、IIIF の画像に注記（アノテーション）を付ける道具です。画像を開き、範囲を描いて、そこに注記を書きます。Annotorious v3 を使い、注記を保存して共有し、後から開き直せるようにしています（[GitHub](https://github.com/nakamura196/iiif-annotator)、[作品等](/ja/works/ldas-iiifAnnotator)）。
+
+## 関連する論文
+
+[デジタル人文学](/ja/topics/digital-humanities/#image)の頁にまとめています。

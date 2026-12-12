@@ -73,6 +73,8 @@ not the other way round. `master/` is excluded from the published site.
   neighbours. For something researchmap does not have (e.g. a grant not on
   researchmap), add it to `master/research_projects.json` **without `rm:id`**.
   It is then listed by `rm_diff.py` / `export_researchmap.py` as "master only".
+- `paper_themes.json` is local-only: it places every paper under one research theme and names the few shown first on the
+  Digital Humanities topic. Add each new paper's id there; the build prints a warning for papers without a theme.
 - Then run `python3 scripts/build_site.py`.
 
 Scripts:

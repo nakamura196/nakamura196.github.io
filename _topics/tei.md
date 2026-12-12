@@ -105,3 +105,7 @@ For reading, [Awase](https://awase.ldas.jp/) opens any DTS entry point.
   <img src="/images/topics/tei-ceteicean-goethe.jpg" alt="Goethe letter edition with metadata, the transcribed letter and the facsimile" loading="lazy">
   <figcaption markdown="span">A letter from Goethe, displayed with CETEIcean: TEI header (left), the text with the encoded words highlighted (centre), and the IIIF image (right). ([Open the edition](https://utda.github.io/goethe/en))</figcaption>
 </figure>
+
+## Related papers
+
+See [Digital Humanities](/topics/digital-humanities/#tei).

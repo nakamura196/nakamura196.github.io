@@ -23,3 +23,7 @@ To check whether an AIP really protects its contents, I also wrote [fault-inject
 ## Archival Packager
 
 [Archival Packager](https://ap.ldas.jp/) is a desktop app for macOS and Windows that creates OAIS information packages (SIP and AIP) from digital files, without typing commands. It identifies file formats with siegfried, checks for viruses with ClamAV, records SHA-256 checksums, and writes METS and PREMIS metadata in a BagIt package. It is meant for archives and small projects that need the steps Archivematica performs, but cannot run a server for it ([GitHub](https://github.com/nakamura196/archival-packager)).
+
+## Related papers
+
+See [Digital Humanities](/topics/digital-humanities/#archive).

@@ -105,3 +105,7 @@ TEI（Text Encoding Initiative）ガイドラインは、研究のためのテ�
   <img src="/images/topics/tei-ceteicean-goethe.jpg" alt="書誌、翻刻した書簡、画像を並べたゲーテ書簡のエディション" loading="lazy">
   <figcaption markdown="span">CETEIcean で表示したゲーテの書簡。左が TEI のヘッダ、中央が本文（注記した語に色が付く）、右が IIIF の画像。（[エディションを開く](https://utda.github.io/goethe/)）</figcaption>
 </figure>
+
+## 関連する論文
+
+[デジタル人文学](/ja/topics/digital-humanities/#tei)の頁にまとめています。

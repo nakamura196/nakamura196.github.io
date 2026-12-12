@@ -21,3 +21,7 @@ Linked Open Data (LOD) gives each person, place, work and object a web address (
 ## Japan Search
 
 [Japan Search](https://jpsearch.go.jp/) is Japan's national platform for cultural heritage metadata, run by the National Diet Library. As a part-time research fellow of the NDL (2019–2026), I worked on the reuse of its data, and showed through talks and papers how to use its LOD, API and utilization schema, with Cultural Japan as a working example. See [Projects](/projects/#ndl).
+
+## Related papers
+
+See [Digital Humanities](/topics/digital-humanities/#lod).

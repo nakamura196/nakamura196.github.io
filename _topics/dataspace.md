@@ -1,7 +1,7 @@
 ---
 title: "Data Spaces and Web3"
 lang: en
-order: 8
+order: 9
 permalink: /topics/dataspace/
 alt_url: /ja/topics/dataspace/
 summary: "Sharing and using cultural heritage data while each holder keeps control of it: LDAS DataSpace and Clio-X."

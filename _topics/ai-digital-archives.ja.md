@@ -1,14 +1,15 @@
 ---
-title: "AI・デジタルアーカイブ・デジタル人文学"
+title: "AI とデジタルアーカイブ"
 lang: ja
 order: 7
-permalink: /ja/topics/ai-da-dh/
-alt_url: /topics/ai-da-dh/
+permalink: /ja/topics/ai-digital-archives/
+alt_url: /topics/ai-digital-archives/
+redirect_from: /ja/topics/ai-da-dh/
 summary: "AI による史料の読み取りを手元の端末で行い、その結果を公開する。KotenOCR、Local OCR、ArchiveBase。"
-projects: [ArchiveBase, KotenOCR, Local OCR, Digital Literary Map]
+projects: [ArchiveBase, KotenOCR, Local OCR]
 ---
 
-AI は、史料の文字の読み取り（手書き・版本の OCR）、録音の書き起こし、人名・地名・日付の抽出ができるようになりました。デジタルアーカイブと人文学にとっての課題は、その結果を、確かめ、引用し、再利用できる形で公開することと、小さなプロジェクトでも費用を抑えて続けられるようにすることです。近年は、IIIF・TEI・デジタル保存で得た知見を、1 つの基盤にまとめる取り組みを進めています。
+AI は、史料の文字の読み取り（手書き・版本の OCR）、録音の書き起こし、人名・地名・日付の抽出ができるようになりました。デジタルアーカイブにとっての課題は、その結果を、確かめ、引用し、再利用できる形で公開することと、小さなプロジェクトでも費用を抑えて続けられるようにすることです。近年は、IIIF・TEI・デジタル保存で得た知見を、1 つの基盤にまとめる取り組みを進めています。
 
 ## ArchiveBase
 
@@ -36,7 +37,3 @@ AI は、史料の文字の読み取り（手書き・版本の OCR）、録音�
   <img src="/images/topics/ai-local-ocr-ja.jpg" alt="左に行ごとの枠を付けた写本の画像、右に各行の読み取り結果を並べた Local OCR の画面" loading="lazy">
   <figcaption markdown="span">Mac 版の Local OCR で『竹取物語』（[国立国会図書館所蔵](https://dl.ndl.go.jp/pid/1287221)）を NDL古典籍OCR-Lite で読み取ったところ。左が画像から見つけた行、右が各行の読み取り結果（修正前）。（[アプリの紹介](https://lo.ldas.jp/)）</figcaption>
 </figure>
-
-## 日本のデジタル文学地図（実験版）
-
-[デジタル文学地図 Experimental](https://dlm.ldas.jp/ja) は、「日本のデジタル文学地図」のための実験的な道具の集まりです。文学作品・資料を地図の上に置くことと、AI による RAG 検索（プロジェクトの資料から答えを探し、出典とともに示す検索）を試しています。
