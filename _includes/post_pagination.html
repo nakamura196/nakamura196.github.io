@@ -1,6 +1,30 @@
 {% include base_path %}
 
-{% if page.previous or page.next %}
+{% if page.collection == "topics" %}
+  {% comment %} Japanese and English topics share one collection, so page.previous/next would cross languages. {% endcomment %}
+  {% assign topics = site.topics | where: "lang", page.lang | sort: "order" %}
+  {% assign prev_topic = nil %}
+  {% assign next_topic = nil %}
+  {% assign found = false %}
+  {% for t in topics %}
+    {% if t.url == page.url %}
+      {% assign found = true %}
+    {% elsif found %}
+      {% assign next_topic = t %}
+      {% break %}
+    {% else %}
+      {% assign prev_topic = t %}
+    {% endif %}
+  {% endfor %}
+  <nav class="pagination" aria-label="{% if page.lang == 'ja' %}トピック{% else %}Topics{% endif %}">
+    {% if prev_topic %}
+      <a href="{{ base_path }}{{ prev_topic.url }}" class="pagination--pager" title="{{ prev_topic.title | escape }}">{% if page.lang == "ja" %}前へ{% else %}Previous{% endif %}</a>
+    {% endif %}
+    {% if next_topic %}
+      <a href="{{ base_path }}{{ next_topic.url }}" class="pagination--pager" title="{{ next_topic.title | escape }}">{% if page.lang == "ja" %}次へ{% else %}Next{% endif %}</a>
+    {% endif %}
+  </nav>
+{% elsif page.previous or page.next %}
   <nav class="pagination">
     {% if page.previous %}
       <a href="{{ base_path }}{{ page.previous.url }}" class="pagination--pager" title="{{ page.previous.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
