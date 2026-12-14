@@ -14,6 +14,11 @@ Linked Open Data (LOD) gives each person, place, work and object a web address (
 
 [Musubi](https://musubi.ldas.jp/) (結び, "tying together") is a Linked Data browser. Give it a URI, and it fetches the data from within the browser and shows it as a table and a graph that you can follow from link to link. It needs no server of its own, and works with Japan Search, Wikidata, DBpedia, the Library of Congress and other sources that allow it.
 
+<figure>
+  <img src="/images/topics/lod-musubi-en.jpg" alt="Musubi home page showing the URI input box and an example Linked Data graph connecting The Great Wave, Hokusai, Wikidata and DBpedia" loading="lazy">
+  <figcaption markdown="span">Musubi home page: enter a URI to fetch RDF directly in the browser and explore it as a table and graph.</figcaption>
+</figure>
+
 ## Cultural Japan
 
 [Cultural Japan](https://cultural.jp/) gathers metadata and IIIF images of Japanese cultural heritage held in Japan and abroad: as of November 2026, 2,778,052 records from 204 databases, including Japan Search, the British Museum and the Art Institute of Chicago. I developed its search system, IIIF viewers and IIIF Discovery, and now run the service. See [Projects](/projects/#cultural-japan).
