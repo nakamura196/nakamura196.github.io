@@ -30,7 +30,12 @@ Working with literary scholars and libraries, I build digital tools for classica
 
 ## Digital Literary Map of Japan
 
-The [Digital Literary Map of Japan](/works/ldas-literary-map) is a collaborative project linking classical Japanese literary works and *utamakura* (poetic place names) on a map. Alongside it, [Digital Literary Map — Experimental](https://dlm.ldas.jp/en) tests experimental tools for placing literary works and materials on a map and searching them with AI through retrieval-augmented generation (RAG), which answers questions from the project's own documents and cites them.
+The [Digital Literary Map of Japan](/works/ldas-literary-map) is a collaborative project linking classical Japanese literary works and *utamakura* (poetic place names) on a map. Alongside it, [Digital Literary Map — Experimental](https://dlm.ldas.jp/en/projects/GXDMiiy26pmTstRRWDDR) tests experimental tools for placing literary works and materials on a map and searching them with AI through retrieval-augmented generation (RAG), which answers questions from the project's own documents and cites them.
+
+<figure>
+  <img src="/images/topics/dlit-dlm-en.jpg" alt="Digital Literary Map Experimental showing 101 poetic place names in the left list and pins plotted across a historical map of Japan" loading="lazy">
+  <figcaption markdown="span">The public Digital Literary Map of Japan on Digital Literary Map — Experimental, plotting 101 poetic places (*utamakura*) with passages and materials on a historical map.</figcaption>
+</figure>
 
 ## Digital Suikoden
 

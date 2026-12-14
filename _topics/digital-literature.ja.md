@@ -30,7 +30,12 @@ projects: [デジタル源氏物語, OdGenji, 日本のデジタル文学地図,
 
 ## 日本のデジタル文学地図
 
-[日本のデジタル文学地図](/ja/works/ldas-literary-map)は、和歌や物語に詠まれた歌枕・名所などの場所と文学資料を地図の上で結びつけてたどる共同研究の取り組みです。あわせて、[デジタル文学地図 Experimental](https://dlm.ldas.jp/ja) として、文学作品・資料を地図の上に置く実験的な道具と、AI による RAG 検索（プロジェクトの資料から答えを探し、出典とともに示す検索）を試しています。
+[日本のデジタル文学地図](/ja/works/ldas-literary-map)は、和歌や物語に詠まれた歌枕・名所などの場所と文学資料を地図の上で結びつけてたどる共同研究の取り組みです。あわせて、[デジタル文学地図 Experimental](https://dlm.ldas.jp/ja/projects/GXDMiiy26pmTstRRWDDR) として、文学作品・資料を地図の上に置く実験的な道具と、AI による RAG 検索（プロジェクトの資料から答えを探し、出典とともに示す検索）を試しています。
+
+<figure>
+  <img src="/images/topics/dlit-dlm-ja.jpg" alt="デジタル文学地図 Experimental の画面。左に歌枕・地名一覧（101件）、右に歴史地図上のピンが表示されている" loading="lazy">
+  <figcaption markdown="span">デジタル文学地図 Experimental で公開している「日本のデジタル文学地図」。101 か所の歌枕・名所を歴史地図上でたどり、用例や資料を開ける。</figcaption>
+</figure>
 
 ## デジタル水滸伝
 
