@@ -1,0 +1,48 @@
+{
+ "@type": "awards",
+ "display": "disclosed",
+ "major_achievement": false,
+ "award_name": {
+  "ja": "ベストポスター賞"
+ },
+ "winners": {
+  "ja": [
+   {
+    "name": "大月希望"
+   },
+   {
+    "name": "小川潤"
+   },
+   {
+    "name": "寺尾美保"
+   },
+   {
+    "name": "井上聡"
+   },
+   {
+    "name": "中村覚"
+   },
+   {
+    "name": "大向一輝"
+   },
+   {
+    "name": "山田太造"
+   }
+  ]
+ },
+ "award_title": {
+  "ja": "複製史料間の関係を構造化する：複数世代にわたる来歴情報のモデル拡張"
+ },
+ "association": {
+  "ja": "人文科学とコンピュータシンポジウム「じんもんこん2026」"
+ },
+ "award_date": "2026-12",
+ "award_type": "japan_society",
+ "address_country": "JPN",
+ "see_also": [
+  {
+   "@id": "https://jinmoncom.jp/sympo2026/program.html#P-8",
+   "label": "url"
+  }
+ ]
+}

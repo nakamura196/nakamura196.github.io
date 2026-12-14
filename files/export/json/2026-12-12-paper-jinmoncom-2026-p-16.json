@@ -1,0 +1,49 @@
+{
+ "@type": "published_papers",
+ "display": "disclosed",
+ "major_achievement": false,
+ "paper_title": {
+  "ja": "編纂史料集における副次的イベント記述：『大日本史料』の合叙とTEIによる構造化"
+ },
+ "authors": {
+  "ja": [
+   {
+    "name": "小風綾乃"
+   },
+   {
+    "name": "中村覚"
+   },
+   {
+    "name": "井上聡"
+   },
+   {
+    "name": "西田友広"
+   },
+   {
+    "name": "金子拓"
+   },
+   {
+    "name": "山田太造"
+   }
+  ]
+ },
+ "publication_date": "2026-12-12",
+ "publication_name": {
+  "ja": "じんもんこん2026論文集"
+ },
+ "volume": "2026",
+ "languages": [
+  "jpn"
+ ],
+ "referee": true,
+ "invited": false,
+ "published_paper_type": "symposium",
+ "rm:is_open_access": false,
+ "see_also": [
+  {
+   "@id": "https://jinmoncom.jp/sympo2026/program.html#P-16",
+   "label": "url",
+   "is_downloadable": false
+  }
+ ]
+}

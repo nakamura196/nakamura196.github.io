@@ -1,0 +1,49 @@
+{
+ "@type": "published_papers",
+ "display": "disclosed",
+ "major_achievement": false,
+ "paper_title": {
+  "ja": "『延喜式』数量情報の構造化による日本古代貢納制度の分析"
+ },
+ "authors": {
+  "ja": [
+   {
+    "name": "神戸航介"
+   },
+   {
+    "name": "渡辺美紗子"
+   },
+   {
+    "name": "戸村美月"
+   },
+   {
+    "name": "小風尚樹"
+   },
+   {
+    "name": "中村覚"
+   },
+   {
+    "name": "後藤真"
+   }
+  ]
+ },
+ "publication_date": "2026-12-12",
+ "publication_name": {
+  "ja": "じんもんこん2026論文集"
+ },
+ "volume": "2026",
+ "languages": [
+  "jpn"
+ ],
+ "referee": true,
+ "invited": false,
+ "published_paper_type": "symposium",
+ "rm:is_open_access": false,
+ "see_also": [
+  {
+   "@id": "https://jinmoncom.jp/sympo2026/program.html#P-3",
+   "label": "url",
+   "is_downloadable": false
+  }
+ ]
+}

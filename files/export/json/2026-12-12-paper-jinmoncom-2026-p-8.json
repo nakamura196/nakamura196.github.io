@@ -1,0 +1,52 @@
+{
+ "@type": "published_papers",
+ "display": "disclosed",
+ "major_achievement": false,
+ "paper_title": {
+  "ja": "複製史料間の関係を構造化する：複数世代にわたる来歴情報のモデル拡張"
+ },
+ "authors": {
+  "ja": [
+   {
+    "name": "大月希望"
+   },
+   {
+    "name": "小川潤"
+   },
+   {
+    "name": "寺尾美保"
+   },
+   {
+    "name": "井上聡"
+   },
+   {
+    "name": "中村覚"
+   },
+   {
+    "name": "大向一輝"
+   },
+   {
+    "name": "山田太造"
+   }
+  ]
+ },
+ "publication_date": "2026-12-12",
+ "publication_name": {
+  "ja": "じんもんこん2026論文集"
+ },
+ "volume": "2026",
+ "languages": [
+  "jpn"
+ ],
+ "referee": true,
+ "invited": false,
+ "published_paper_type": "symposium",
+ "rm:is_open_access": false,
+ "see_also": [
+  {
+   "@id": "https://jinmoncom.jp/sympo2026/program.html#P-8",
+   "label": "url",
+   "is_downloadable": false
+  }
+ ]
+}
