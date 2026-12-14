@@ -5,10 +5,10 @@ order: 8
 permalink: /topics/digital-humanities/
 alt_url: /ja/topics/digital-humanities/
 summary: "Research with historians, literary scholars and archivists, with all my papers grouped by theme: historical data infrastructure, characters, people and events, community archives, texts, images, linked data and preservation."
-projects: [Digital Tale of Genji, HIMIKO, hi-glyph, Digital Literary Map]
+projects: [HIMIKO, hi-glyph]
 ---
 
-Digital humanities asks questions about texts, images and the people behind them with the help of data and computation. I work on it together with historians, literary scholars, linguists and archivists. The other topics describe tools; this page gathers the research behind them. Every paper is placed under one main theme. A few are shown for each, and the rest open from the line below them. Books, articles and talks are on the [Publications](/publications/) and [Talks](/talks/) pages.
+Digital humanities asks questions about texts, images and the people behind them with the help of data and computation. I work on it together with historians, literary scholars, linguists and archivists. While the other topics describe tools and domain projects (see [Digital Literary Studies](/topics/digital-literature/) for individual literary projects), this page gathers the research behind them. Every paper is placed under one main theme. A few are shown for each, and the rest open from the line below them. Books, articles and talks are on the [Publications](/publications/) and [Talks](/talks/) pages.
 
 ## Research data infrastructure for historical sources {#infra}
 
@@ -45,10 +45,6 @@ How to encode Japanese and other sources in TEI, and how to build editing and re
 How to compare, search and annotate images of manuscripts, calligraphic models, scrapbooks and old maps. Tools: [IIIF](/topics/iiif/).
 
 {% include gen/theme-image-en.html %}
-
-### Digital Literary Map of Japan (experimental)
-
-The [Digital Literary Map — Experimental](https://dlm.ldas.jp/ja) is a set of experimental tools for the Digital Literary Map of Japan: placing literary works and materials on a map, and searching them with AI through retrieval-augmented generation (RAG), which answers questions from the project's own documents and cites them.
 
 ## Linked data {#lod}
 

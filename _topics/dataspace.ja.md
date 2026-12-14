@@ -1,7 +1,7 @@
 ---
 title: "データスペース・Web3"
 lang: ja
-order: 9
+order: 10
 permalink: /ja/topics/dataspace/
 alt_url: /topics/dataspace/
 summary: "提供する機関がデータの管理を保ったまま、文化資源のデータを共有し利用する。LDAS DataSpace と Clio-X。"
