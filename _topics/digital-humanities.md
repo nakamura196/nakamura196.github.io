@@ -10,6 +10,15 @@ projects: [HIMIKO, hi-glyph]
 
 Digital humanities asks questions about texts, images and the people behind them with the help of data and computation. I work on it together with historians, literary scholars, linguists and archivists. While the other topics describe tools and domain projects (see [Digital Literary Studies](/topics/digital-literature/) for individual literary projects), this page gathers the research behind them. Every paper is placed under one main theme. A few are shown for each, and the rest open from the line below them. Books, articles and talks are on the [Publications](/publications/) and [Talks](/talks/) pages.
 
+## Overview of the research {#overview}
+
+Sources are digitized and shared as images ([IIIF](/topics/iiif/)). Text and names are extracted with AI and [TEI](/topics/tei/), and people, places and documents are connected ([Linked Open Data](/topics/lod/)). Gaps in the sources are filled by estimates, and the result becomes something people can experience. What they notice there leads back to the sources. At every stage, I aim to keep a record of provenance and evidence.
+
+<figure>
+  <a href="/images/topics/dh-timemachine-en.jpg"><img src="/images/topics/dh-timemachine-en.jpg" alt="Diagram with Big Data of the Past at the center, labeled with provenance, and five stages around it: digitization, automated mark-up, connection, simulation and experience" loading="lazy"></a>
+  <figcaption markdown="span">Five stages from historical sources to a town of the past. Drawn after the "[5 key components](https://youtu.be/8KWM36wY-QM)" of Time Machine Europe. "With provenance" is my addition. The town and people are illustrations.</figcaption>
+</figure>
+
 ## Research data infrastructure for historical sources {#infra}
 
 With historians at the Historiographical Institute, University of Tokyo, and elsewhere: how to manage, connect and publish the data that historical research produces, from knowledge bases to full-text search of printed source collections.

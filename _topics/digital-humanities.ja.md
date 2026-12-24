@@ -10,6 +10,15 @@ projects: [HIMIKO, hi-glyph]
 
 デジタル人文学は、テキストや画像と、それを残した人々についての問いに、データと計算を用いて取り組む分野です。歴史学・文学・言語学・アーカイブズ学の研究者と共同で研究を進めています。ほかのトピックが道具や分野別の取り組み（文学作品の個別プロジェクトは[デジタル文学](/ja/topics/digital-literature/)）を紹介するのに対し、この頁ではその背景にある研究をまとめます。論文はすべて、主なテーマ 1 つに割り当てました。テーマごとに数件を示し、残りはその下の行を開くと表示されます。書籍・記事は[業績](/ja/publications/)、発表は[講演・発表](/ja/talks/)の頁にあります。
 
+## 研究の全体像 {#overview}
+
+史料を画像にし（[IIIF](/ja/topics/iiif/)）、AI や [TEI](/ja/topics/tei/) で本文と名前を取り出し、人・場所・資料を結び（[Linked Open Data](/ja/topics/lod/)）、資料に無い部分を推定で補い、体験できる形にします。体験して気づいたことは、また史料へ戻ります。どの段階でも、来歴と根拠を残すことを重視しています。
+
+<figure>
+  <a href="/images/topics/dh-timemachine-ja.jpg"><img src="/images/topics/dh-timemachine-ja.jpg" alt="中央に過去のビッグデータがあり、その周りをデジタル化、構造化、つなぐ、シミュレーション、体験の 5 つの段階が巡る図。中央には「来歴と根拠を残す」とある" loading="lazy"></a>
+  <figcaption markdown="span">史料から過去の町をたどる 5 つの段階。Time Machine Europe の「[5 key components](https://youtu.be/8KWM36wY-QM)」をもとに作図。「来歴と根拠を残す」は、こちらで加えたもの。町や人は説明用の絵。</figcaption>
+</figure>
+
 ## 史料の研究データ基盤 {#infra}
 
 東京大学史料編纂所などの歴史研究者とともに、歴史研究から生まれるデータを管理し、つなぎ、公開する方法を研究しています。知識ベースの構築から、史料集の版面画像の全文検索までを扱います。
