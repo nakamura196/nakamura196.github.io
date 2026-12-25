@@ -931,7 +931,18 @@ pre code {
   gap: 4px 12px;
   font-weight: 700;
 }
+.cv-item-title {
+  min-width: 0;
+}
+@media (min-width: 641px) {
+  .cv-item-header {
+    flex-wrap: nowrap;
+    gap: 4px 24px;
+  }
+}
 .cv-item-date {
+  flex-shrink: 0;
+  white-space: nowrap;
   font-family: var(--global-mono);
   font-size: 12px;
   font-weight: 400;
