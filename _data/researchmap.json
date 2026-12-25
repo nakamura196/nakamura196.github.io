@@ -1054,6 +1054,38 @@
       "url": "https://historiansworkshop.org/about/about-tokyo-digital-history/"
     }
   ],
+  "media": [
+    {
+      "title": "Interview with Satoru Nakamura (3): Research on the Digital Preservation of Historical Materials",
+      "titleJa": "中村覚さんインタビュー③「歴史資料のデジタル保存」研究",
+      "event": "Jinbun Dokugaku Note (interviews with researchers)",
+      "eventJa": "ジンブン独学ノート 実践編（研究者インタビュー）",
+      "publisher": "Jibunjinbun",
+      "publisherJa": "株式会社ジブンジンブン",
+      "date": "2026-12-16",
+      "url": "https://jibunjinbun.com/self-study/practice/nakamura-rekishishiryo-digital-hozon3/"
+    },
+    {
+      "title": "Interview with Satoru Nakamura (2): Research on the Digital Preservation of Historical Materials",
+      "titleJa": "中村覚さんインタビュー②「歴史資料のデジタル保存」研究",
+      "event": "Jinbun Dokugaku Note (interviews with researchers)",
+      "eventJa": "ジンブン独学ノート 実践編（研究者インタビュー）",
+      "publisher": "Jibunjinbun",
+      "publisherJa": "株式会社ジブンジンブン",
+      "date": "2026-11-25",
+      "url": "https://jibunjinbun.com/self-study/practice/nakamura-rekishishiryo-digital-hozon2/"
+    },
+    {
+      "title": "Interview with Satoru Nakamura (1): Research on the Digital Preservation of Historical Materials",
+      "titleJa": "中村覚さんインタビュー①「歴史資料のデジタル保存」研究",
+      "event": "Jinbun Dokugaku Note (interviews with researchers)",
+      "eventJa": "ジンブン独学ノート 実践編（研究者インタビュー）",
+      "publisher": "Jibunjinbun",
+      "publisherJa": "株式会社ジブンジンブン",
+      "date": "2026-11-05",
+      "url": "https://jibunjinbun.com/self-study/practice/nakamura-rekishishiryo-digital-hozon1/"
+    }
+  ],
   "counts": {
     "papers": 132,
     "refereed": 78,

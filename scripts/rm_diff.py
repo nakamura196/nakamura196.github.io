@@ -27,7 +27,7 @@ MASTER = Path(__file__).resolve().parent.parent / "master"
 KINDS = ("books_etc", "published_papers", "misc", "presentations",
          "research_experience", "education", "awards", "research_projects",
          "committee_memberships", "works", "association_memberships",
-         "social_contribution", "research_areas", "research_interests")
+         "social_contribution", "media_coverage", "research_areas", "research_interests")
 VOLATILE = {"rm:modified", "rm:modifier_id", "rm:modifier_type", "@id", "@reverse"}
 # If a record was edited only on one side, `rm:created`-type fields still match.
 

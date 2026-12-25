@@ -569,6 +569,20 @@ def gen_profile_data():
             "url": link(it),
         })
 
+    media = []
+    for it in sorted(fetch("media_coverage"),
+                     key=lambda x: x.get("publication_date", ""), reverse=True):
+        media.append({
+            "title": lang(it.get("media_coverage_title")),
+            "titleJa": lang(it.get("media_coverage_title"), "ja"),
+            "event": lang(it.get("event")),
+            "eventJa": lang(it.get("event"), "ja"),
+            "publisher": lang(it.get("publisher")),
+            "publisherJa": lang(it.get("publisher"), "ja"),
+            "date": it.get("publication_date", ""),
+            "url": link(it),
+        })
+
     areas = [{
         "discipline": lang(it.get("discipline")),
         "field": lang(it.get("research_field")),
@@ -614,12 +628,13 @@ def gen_profile_data():
         "works": works,
         "memberships": memberships,
         "outreach": outreach,
+        "media": media,
         "counts": counts,
     }
     (ROOT / "_data" / "researchmap.json").write_text(
         json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"  _data/researchmap.json: {len(works)} works, "
-          f"{len(memberships)} memberships, {len(outreach)} outreach, "
+          f"{len(memberships)} memberships, {len(outreach)} outreach, {len(media)} media, "
           f"{len(keywords)} keywords")
 
 
@@ -632,6 +647,7 @@ def main():
                      "research_experience", "education", "awards",
                      "research_projects", "committee_memberships", "works",
                      "association_memberships", "social_contribution",
+                     "media_coverage",
                      "research_areas", "research_interests"):
             fetch(kind)
         fetch_root()

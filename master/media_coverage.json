@@ -1,0 +1,77 @@
+[
+ {
+  "@type": "media_coverage",
+  "display": "disclosed",
+  "major_achievement": false,
+  "media_coverage_title": {
+   "ja": "中村覚さんインタビュー③「歴史資料のデジタル保存」研究",
+   "en": "Interview with Satoru Nakamura (3): Research on the Digital Preservation of Historical Materials"
+  },
+  "publisher": {
+   "ja": "株式会社ジブンジンブン",
+   "en": "Jibunjinbun"
+  },
+  "event": {
+   "ja": "ジンブン独学ノート 実践編（研究者インタビュー）",
+   "en": "Jinbun Dokugaku Note (interviews with researchers)"
+  },
+  "publication_date": "2026-12-16",
+  "media_coverage_type": "internet",
+  "see_also": [
+   {
+    "label": "url",
+    "@id": "https://jibunjinbun.com/self-study/practice/nakamura-rekishishiryo-digital-hozon3/"
+   }
+  ]
+ },
+ {
+  "@type": "media_coverage",
+  "display": "disclosed",
+  "major_achievement": false,
+  "media_coverage_title": {
+   "ja": "中村覚さんインタビュー②「歴史資料のデジタル保存」研究",
+   "en": "Interview with Satoru Nakamura (2): Research on the Digital Preservation of Historical Materials"
+  },
+  "publisher": {
+   "ja": "株式会社ジブンジンブン",
+   "en": "Jibunjinbun"
+  },
+  "event": {
+   "ja": "ジンブン独学ノート 実践編（研究者インタビュー）",
+   "en": "Jinbun Dokugaku Note (interviews with researchers)"
+  },
+  "publication_date": "2026-11-25",
+  "media_coverage_type": "internet",
+  "see_also": [
+   {
+    "label": "url",
+    "@id": "https://jibunjinbun.com/self-study/practice/nakamura-rekishishiryo-digital-hozon2/"
+   }
+  ]
+ },
+ {
+  "@type": "media_coverage",
+  "display": "disclosed",
+  "major_achievement": false,
+  "media_coverage_title": {
+   "ja": "中村覚さんインタビュー①「歴史資料のデジタル保存」研究",
+   "en": "Interview with Satoru Nakamura (1): Research on the Digital Preservation of Historical Materials"
+  },
+  "publisher": {
+   "ja": "株式会社ジブンジンブン",
+   "en": "Jibunjinbun"
+  },
+  "event": {
+   "ja": "ジンブン独学ノート 実践編（研究者インタビュー）",
+   "en": "Jinbun Dokugaku Note (interviews with researchers)"
+  },
+  "publication_date": "2026-11-05",
+  "media_coverage_type": "internet",
+  "see_also": [
+   {
+    "label": "url",
+    "@id": "https://jibunjinbun.com/self-study/practice/nakamura-rekishishiryo-digital-hozon1/"
+   }
+  ]
+ }
+]
