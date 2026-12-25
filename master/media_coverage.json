@@ -73,5 +73,150 @@
     "@id": "https://jibunjinbun.com/self-study/practice/nakamura-rekishishiryo-digital-hozon1/"
    }
   ]
+ },
+ {
+  "@type": "media_coverage",
+  "display": "disclosed",
+  "major_achievement": false,
+  "media_coverage_title": {
+   "ja": "戦争の時代と東京大学 〜平賀譲から南原繁へ〜",
+   "en": "The University of Tokyo in the Age of War: From Yuzuru Hiraga to Shigeru Nanbara"
+  },
+  "publisher": {
+   "ja": "NHK",
+   "en": "NHK"
+  },
+  "event": {
+   "ja": "ETV特集（NHK Eテレ）",
+   "en": "ETV Tokushu (NHK E-Tele)"
+  },
+  "publication_date": "2026-08-15",
+  "media_coverage_type": "tv_or_radio_program",
+  "description": {
+   "ja": "番組制作にあたり、平賀譲デジタルアーカイブの図面に関する資料を提供",
+   "en": "Provided materials on drawings in the Yuzuru Hiraga Digital Archive for the production"
+  },
+  "see_also": [
+   {
+    "label": "url",
+    "@id": "https://www.web.nhk/tv/an/etv21c/pl/series-tep-M2ZWLQ6RQP/ep/RQNP4N4R2N"
+   }
+  ]
+ },
+ {
+  "@type": "media_coverage",
+  "display": "disclosed",
+  "major_achievement": false,
+  "media_coverage_title": {
+   "ja": "「琉球国之図」デジタル画像ウエブ公開",
+   "en": "Digital Images of the Ryukyu Kuni no Zu Released Online"
+  },
+  "publisher": {
+   "ja": "琉球朝日放送",
+   "en": "Ryukyu Asahi Broadcasting (QAB)"
+  },
+  "event": {
+   "ja": "QAB NEWS Headline",
+   "en": "QAB NEWS Headline"
+  },
+  "publication_date": "2026-03-23",
+  "media_coverage_type": "tv_or_radio_program",
+  "description": {
+   "ja": "構築に携わった「琉球国之図」デジタルアーカイブの紹介",
+   "en": "Coverage of the Ryukyu Kuni no Zu digital archive, which I helped build"
+  },
+  "see_also": [
+   {
+    "label": "url",
+    "@id": "https://www.qab.co.jp/news/20260323287937.html"
+   }
+  ]
+ },
+ {
+  "@type": "media_coverage",
+  "display": "disclosed",
+  "major_achievement": false,
+  "media_coverage_title": {
+   "ja": "「琉球国之図」ウェブ公開 現在の地図と照合も 東大史料編纂所",
+   "en": "Ryukyu Kuni no Zu Released Online, with Comparison to Present-Day Maps"
+  },
+  "publisher": {
+   "ja": "琉球新報社",
+   "en": "Ryukyu Shimpo"
+  },
+  "event": {
+   "ja": "琉球新報デジタル",
+   "en": "Ryukyu Shimpo Digital"
+  },
+  "publication_date": "2026-03-20",
+  "media_coverage_type": "internet",
+  "description": {
+   "ja": "デジタルアーカイブの利用方法を解説する様子を写真で掲載",
+   "en": "With a photograph of me explaining how to use the digital archive"
+  },
+  "see_also": [
+   {
+    "label": "url",
+    "@id": "https://ryukyushimpo.jp/culture/entry-5133139.html"
+   }
+  ]
+ },
+ {
+  "@type": "media_coverage",
+  "display": "disclosed",
+  "major_achievement": false,
+  "media_coverage_title": {
+   "ja": "精密な「琉球国之図」デジタルに 王国独自の測量技術示す史料 東大史料編纂所と美ら島財団が公開",
+   "en": "Detailed Ryukyu Kuni no Zu Goes Digital, Showing the Kingdom's Own Surveying Techniques"
+  },
+  "publisher": {
+   "ja": "沖縄タイムス社",
+   "en": "The Okinawa Times"
+  },
+  "event": {
+   "ja": "沖縄タイムス＋プラス",
+   "en": "Okinawa Times Plus"
+  },
+  "publication_date": "2026-03-19",
+  "media_coverage_type": "internet",
+  "description": {
+   "ja": "構築に携わった「琉球国之図」デジタルアーカイブの紹介",
+   "en": "Coverage of the Ryukyu Kuni no Zu digital archive, which I helped build"
+  },
+  "see_also": [
+   {
+    "label": "url",
+    "@id": "https://www.okinawatimes.co.jp/articles/-/1798049"
+   }
+  ]
+ },
+ {
+  "@type": "media_coverage",
+  "display": "disclosed",
+  "major_achievement": false,
+  "media_coverage_title": {
+   "ja": "古地図 HPで公開 東大史料編纂所 県博所蔵史料など",
+   "en": "Old Maps Released Online by the Historiographical Institute, The University of Tokyo"
+  },
+  "publisher": {
+   "ja": "沖縄タイムス社",
+   "en": "The Okinawa Times"
+  },
+  "event": {
+   "ja": "沖縄タイムス＋プラス",
+   "en": "Okinawa Times Plus"
+  },
+  "publication_date": "2025-03-28",
+  "media_coverage_type": "internet",
+  "description": {
+   "ja": "構築に携わった「15世紀の日本図・琉球図デジタルアーカイブ」の紹介",
+   "en": "Coverage of the 15th Century Japan/Ryukyu Maps Archive, which I helped build"
+  },
+  "see_also": [
+   {
+    "label": "url",
+    "@id": "https://www.okinawatimes.co.jp/articles/-/1552981"
+   }
+  ]
  }
 ]

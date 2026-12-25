@@ -256,6 +256,7 @@
         </div>
         <div class="cv-item-content">
           <div class="cv-item-subtitle">{% if lang == "ja" %}{{ m.eventJa }}{% if m.publisherJa != "" %}、{{ m.publisherJa }}{% endif %}{% else %}{{ m.event }}{% if m.publisher != "" %}, {{ m.publisher }}{% endif %}{% endif %}</div>
+          {% if m.description != "" %}<div class="cv-item-summary">{% if lang == "ja" %}{{ m.descriptionJa }}{% else %}{{ m.description }}{% endif %}</div>{% endif %}
         </div>
       </li>
       {% endfor %}

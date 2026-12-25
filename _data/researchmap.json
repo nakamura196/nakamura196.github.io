@@ -1063,7 +1063,9 @@
       "publisher": "Jibunjinbun",
       "publisherJa": "株式会社ジブンジンブン",
       "date": "2026-12-16",
-      "url": "https://jibunjinbun.com/self-study/practice/nakamura-rekishishiryo-digital-hozon3/"
+      "url": "https://jibunjinbun.com/self-study/practice/nakamura-rekishishiryo-digital-hozon3/",
+      "description": "",
+      "descriptionJa": ""
     },
     {
       "title": "Interview with Satoru Nakamura (2): Research on the Digital Preservation of Historical Materials",
@@ -1073,7 +1075,9 @@
       "publisher": "Jibunjinbun",
       "publisherJa": "株式会社ジブンジンブン",
       "date": "2026-11-25",
-      "url": "https://jibunjinbun.com/self-study/practice/nakamura-rekishishiryo-digital-hozon2/"
+      "url": "https://jibunjinbun.com/self-study/practice/nakamura-rekishishiryo-digital-hozon2/",
+      "description": "",
+      "descriptionJa": ""
     },
     {
       "title": "Interview with Satoru Nakamura (1): Research on the Digital Preservation of Historical Materials",
@@ -1083,7 +1087,69 @@
       "publisher": "Jibunjinbun",
       "publisherJa": "株式会社ジブンジンブン",
       "date": "2026-11-05",
-      "url": "https://jibunjinbun.com/self-study/practice/nakamura-rekishishiryo-digital-hozon1/"
+      "url": "https://jibunjinbun.com/self-study/practice/nakamura-rekishishiryo-digital-hozon1/",
+      "description": "",
+      "descriptionJa": ""
+    },
+    {
+      "title": "The University of Tokyo in the Age of War: From Yuzuru Hiraga to Shigeru Nanbara",
+      "titleJa": "戦争の時代と東京大学 〜平賀譲から南原繁へ〜",
+      "event": "ETV Tokushu (NHK E-Tele)",
+      "eventJa": "ETV特集（NHK Eテレ）",
+      "publisher": "NHK",
+      "publisherJa": "NHK",
+      "date": "2026-08-15",
+      "url": "https://www.web.nhk/tv/an/etv21c/pl/series-tep-M2ZWLQ6RQP/ep/RQNP4N4R2N",
+      "description": "Provided materials on drawings in the Yuzuru Hiraga Digital Archive for the production",
+      "descriptionJa": "番組制作にあたり、平賀譲デジタルアーカイブの図面に関する資料を提供"
+    },
+    {
+      "title": "Digital Images of the Ryukyu Kuni no Zu Released Online",
+      "titleJa": "「琉球国之図」デジタル画像ウエブ公開",
+      "event": "QAB NEWS Headline",
+      "eventJa": "QAB NEWS Headline",
+      "publisher": "Ryukyu Asahi Broadcasting (QAB)",
+      "publisherJa": "琉球朝日放送",
+      "date": "2026-03-23",
+      "url": "https://www.qab.co.jp/news/20260323287937.html",
+      "description": "Coverage of the Ryukyu Kuni no Zu digital archive, which I helped build",
+      "descriptionJa": "構築に携わった「琉球国之図」デジタルアーカイブの紹介"
+    },
+    {
+      "title": "Ryukyu Kuni no Zu Released Online, with Comparison to Present-Day Maps",
+      "titleJa": "「琉球国之図」ウェブ公開 現在の地図と照合も 東大史料編纂所",
+      "event": "Ryukyu Shimpo Digital",
+      "eventJa": "琉球新報デジタル",
+      "publisher": "Ryukyu Shimpo",
+      "publisherJa": "琉球新報社",
+      "date": "2026-03-20",
+      "url": "https://ryukyushimpo.jp/culture/entry-5133139.html",
+      "description": "With a photograph of me explaining how to use the digital archive",
+      "descriptionJa": "デジタルアーカイブの利用方法を解説する様子を写真で掲載"
+    },
+    {
+      "title": "Detailed Ryukyu Kuni no Zu Goes Digital, Showing the Kingdom's Own Surveying Techniques",
+      "titleJa": "精密な「琉球国之図」デジタルに 王国独自の測量技術示す史料 東大史料編纂所と美ら島財団が公開",
+      "event": "Okinawa Times Plus",
+      "eventJa": "沖縄タイムス＋プラス",
+      "publisher": "The Okinawa Times",
+      "publisherJa": "沖縄タイムス社",
+      "date": "2026-03-19",
+      "url": "https://www.okinawatimes.co.jp/articles/-/1798049",
+      "description": "Coverage of the Ryukyu Kuni no Zu digital archive, which I helped build",
+      "descriptionJa": "構築に携わった「琉球国之図」デジタルアーカイブの紹介"
+    },
+    {
+      "title": "Old Maps Released Online by the Historiographical Institute, The University of Tokyo",
+      "titleJa": "古地図 HPで公開 東大史料編纂所 県博所蔵史料など",
+      "event": "Okinawa Times Plus",
+      "eventJa": "沖縄タイムス＋プラス",
+      "publisher": "The Okinawa Times",
+      "publisherJa": "沖縄タイムス社",
+      "date": "2025-03-28",
+      "url": "https://www.okinawatimes.co.jp/articles/-/1552981",
+      "description": "Coverage of the 15th Century Japan/Ryukyu Maps Archive, which I helped build",
+      "descriptionJa": "構築に携わった「15世紀の日本図・琉球図デジタルアーカイブ」の紹介"
     }
   ],
   "counts": {

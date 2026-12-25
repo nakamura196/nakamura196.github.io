@@ -581,6 +581,8 @@ def gen_profile_data():
             "publisherJa": lang(it.get("publisher"), "ja"),
             "date": it.get("publication_date", ""),
             "url": link(it),
+            "description": lang(it.get("description")),
+            "descriptionJa": lang(it.get("description"), "ja"),
         })
 
     areas = [{
