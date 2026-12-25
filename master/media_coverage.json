@@ -1,5 +1,6 @@
 [
  {
+  "rm:id": "55744559",
   "@type": "media_coverage",
   "display": "disclosed",
   "major_achievement": false,
@@ -25,6 +26,7 @@
   ]
  },
  {
+  "rm:id": "55744560",
   "@type": "media_coverage",
   "display": "disclosed",
   "major_achievement": false,
@@ -50,6 +52,7 @@
   ]
  },
  {
+  "rm:id": "55744562",
   "@type": "media_coverage",
   "display": "disclosed",
   "major_achievement": false,
@@ -75,6 +78,7 @@
   ]
  },
  {
+  "rm:id": "55744563",
   "@type": "media_coverage",
   "display": "disclosed",
   "major_achievement": false,
@@ -91,7 +95,7 @@
    "en": "ETV Tokushu (NHK E-Tele)"
   },
   "publication_date": "2026-08-15",
-  "media_coverage_type": "tv_or_radio_program",
+  "media_coverage_type": "media_report",
   "description": {
    "ja": "番組制作にあたり、平賀譲デジタルアーカイブの図面に関する資料を提供",
    "en": "Provided materials on drawings in the Yuzuru Hiraga Digital Archive for the production"
@@ -104,6 +108,7 @@
   ]
  },
  {
+  "rm:id": "55744564",
   "@type": "media_coverage",
   "display": "disclosed",
   "major_achievement": false,
@@ -120,7 +125,7 @@
    "en": "QAB NEWS Headline"
   },
   "publication_date": "2026-03-23",
-  "media_coverage_type": "tv_or_radio_program",
+  "media_coverage_type": "media_report",
   "description": {
    "ja": "構築に携わった「琉球国之図」デジタルアーカイブの紹介",
    "en": "Coverage of the Ryukyu Kuni no Zu digital archive, which I helped build"
@@ -133,6 +138,7 @@
   ]
  },
  {
+  "rm:id": "55744565",
   "@type": "media_coverage",
   "display": "disclosed",
   "major_achievement": false,
@@ -162,6 +168,7 @@
   ]
  },
  {
+  "rm:id": "55744566",
   "@type": "media_coverage",
   "display": "disclosed",
   "major_achievement": false,
@@ -191,6 +198,7 @@
   ]
  },
  {
+  "rm:id": "55744558",
   "@type": "media_coverage",
   "display": "disclosed",
   "major_achievement": false,
